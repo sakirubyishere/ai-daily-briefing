@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="headline" content="俄乌战场凸显新兴技术重要性，星链与Palantir将杀伤链压缩至分钟级">
+<meta name="idx-title" content="俄乌战场凸显新兴技术重要性，星链与Palantir将杀伤链压缩至分钟级">
+<title>智武防务人工智能每日速报 — 2026年11月30日</title>
+<style>
+  :root{
+    --paper:#f3ead3;
+    --paper-edge:#e2d4b0;
+    --ink:#262019;
+    --ink-soft:#564b3c;
+    --red:#7c1f1f;
+    --rule:#262019;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:#cdbf9e;
+    background-image:radial-gradient(circle at 50% 0%, #d8caa6 0%, #c2b389 100%);
+    font-family:"Noto Serif SC","Songti SC",STSong,SimSun,Georgia,"Times New Roman",serif;
+    color:var(--ink);
+    padding:40px 14px 64px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .paper{
+    max-width:860px; margin:0 auto;
+    background:var(--paper);
+    background-image:
+      repeating-linear-gradient(0deg, rgba(120,90,40,.018) 0 2px, transparent 2px 4px);
+    padding:50px 54px 60px;
+    box-shadow:0 14px 48px rgba(40,25,10,.45);
+    border:1px solid var(--paper-edge);
+    position:relative;
+  }
+  .paper::after{
+    content:""; position:absolute; inset:0; pointer-events:none;
+    box-shadow:inset 0 0 60px rgba(90,60,20,.18);
+  }
+
+  /* ===== 板头 ===== */
+  .masthead{ text-align:center; border-bottom:3px double var(--rule); padding-bottom:14px; }
+  .masthead .kicker{
+    font-size:12px; letter-spacing:8px; color:var(--ink-soft);
+    text-transform:uppercase; margin-bottom:10px;
+  }
+  .masthead .title{
+    font-size:44px; font-weight:900; letter-spacing:7px; margin:0;
+    line-height:1.12; color:var(--ink);
+    text-shadow:0 1px 0 rgba(255,255,255,.25);
+  }
+  .masthead .sub{
+    font-size:13px; letter-spacing:5px; color:var(--ink-soft);
+    margin-top:8px;
+  }
+  .dateline{
+    display:flex; justify-content:space-between; align-items:center;
+    font-size:12.5px; letter-spacing:2px; color:var(--ink-soft);
+    border-bottom:1px solid var(--rule); padding:7px 2px; margin-top:10px;
+  }
+  .dateline .edition{ color:var(--red); font-weight:700; letter-spacing:3px; }
+
+  /* ===== 今日新闻速览 ===== */
+  .overview{
+    border:1.5px solid var(--rule); padding:16px 20px; margin:22px 0 8px;
+    background:rgba(124,31,31,.045);
+  }
+  .overview h3{
+    margin:0 0 10px; font-size:16px; letter-spacing:6px; text-align:center;
+    color:var(--red);
+  }
+  .overview p{ margin:0; font-size:14.5px; line-height:1.95; text-align:justify; }
+
+  /* ===== 类别分栏 ===== */
+  .cat-section{ margin-top:6px; }
+  .cat-head{
+    text-align:center; margin:30px 0 6px; font-size:18px; font-weight:800;
+    letter-spacing:6px; color:var(--ink);
+  }
+  .cat-head::before, .cat-head::after{
+    content:"◆"; color:var(--red); font-size:11px; margin:0 12px; vertical-align:middle;
+  }
+
+  /* ===== 新闻模块 ===== */
+  .news-item{ border-top:1px solid var(--rule); padding:16px 0 18px; }
+  .news-item:first-of-type{ border-top:none; }
+  .news-title{ font-size:21px; font-weight:800; margin:2px 0 7px; line-height:1.38; }
+  .news-meta{
+    font-size:12px; color:var(--ink-soft); font-style:italic;
+    margin-bottom:11px; letter-spacing:.4px;
+  }
+  .news-meta a{ color:var(--red); text-decoration:underline; }
+  .news-brief{ font-size:14.5px; line-height:1.98; text-align:justify; margin:0 0 13px; }
+  .news-value{
+    border-left:3px solid var(--red); padding:7px 0 7px 15px;
+    background:rgba(124,31,31,.05);
+  }
+  .news-value .vlabel{
+    font-weight:800; color:var(--red); font-size:14px; letter-spacing:1px;
+  }
+  .news-value p{ margin:7px 0 0; font-size:13.5px; line-height:1.95; text-align:justify; }
+
+  .empty{ font-size:13.5px; color:var(--ink-soft); font-style:italic; text-align:center; padding:14px 0; }
+
+  /* ===== 页脚 ===== */
+  .footer{
+    border-top:3px double var(--rule); margin-top:34px; padding-top:12px;
+    text-align:center; font-size:11px; color:var(--ink-soft); letter-spacing:1px; line-height:1.8;
+  }
+  @media (max-width:600px){
+    .paper{ padding:32px 22px 40px; }
+    .masthead .title{ font-size:32px; letter-spacing:3px; }
+  }
+</style>
+
+<style id="issue-nav-style">
+.issue-nav{
+  display:flex;align-items:center;justify-content:center;gap:16px;
+  margin:34px 0 4px;padding:20px 0;border-top:1px solid #262019;border-bottom:1px solid #262019;
+  font-family:"Noto Serif SC","Songti SC",STSong,SimSun,Georgia,serif;
+}
+.issue-nav .nav-item{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:12px 18px;border:1px solid #C9B78E;background:#EDE2C6;
+  color:#7C1F1F;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:1px;
+  white-space:nowrap;transition:background .15s,color .15s;
+}
+.issue-nav .nav-item:hover{background:#262019;color:#F3EAD3;}
+.issue-nav .nav-index{background:#262019;border-color:#262019;color:#F3EAD3;letter-spacing:2px;}
+.issue-nav .nav-index:hover{background:#7C1F1F;border-color:#7C1F1F;color:#F3EAD3;}
+.issue-nav .nav-rss{background:transparent;border-color:#D8CBAA;color:#8A7B63;letter-spacing:1px;}
+.issue-nav .nav-rss:hover{background:#EDE2C6;border-color:#C9B78E;color:#7C1F1F;}
+.issue-nav .nav-disabled{color:#8A7B63;background:transparent;border-color:#D8CBAA;cursor:default;}
+.issue-nav .nav-disabled:hover{background:transparent;color:#8A7B63;}
+@media (max-width:600px){
+  .issue-nav{flex-wrap:wrap;gap:10px;}
+  .issue-nav .nav-item{font-size:12px;padding:10px 14px;}
+}
+</style>
+</head>
+<body>
+<div class="paper">
+
+  <!-- ============ 板头 ============ -->
+  <header class="masthead">
+    <div class="kicker">Global Artificial Intelligence Daily</div>
+    <h1 class="title">智武防务人工智能每日速报</h1>
+    <div class="sub">全 球 人 工 智 能 动 态 综 述</div>
+  </header>
+  <div class="dateline">
+    <span>2026年11月30日　星期一</span>
+    <span class="edition">每 日 一 刊 · 手 动 生 成</span>
+  </div>
+
+  <!-- ============ 今日新闻速览 ============ -->
+  <section class="overview">
+    <h3>今 日 新 闻 速 览</h3>
+    <p>本期为周一扩窗特刊，覆盖北京时间11月27日至29日三天动态，共收录16条要闻。算力侧，亚马逊Trainium4以半价首次对外销售，OpenAI自研推理芯片Jalapeño曝光，台积电先进封装外溢、2纳米占比攀升，"能效+产能"双紧格局显现。技术侧，上海AI Lab开源四维视觉模型π⁴，中国电信以8192张昇腾卡训出285B大模型，Claude靠匿名文本"指纹"识别过半ICML审稿人。商业侧，Anthropic万亿美元定价实验持续发酵，DeepSeek落地千亿融资并新增增值电信业务。政策侧，"十五五"深化"人工智能+"行动、天津数据条例与就业配套密集出台。国防侧，波兰3亿美元采购Palantir Maven系统，美海岸警卫队推进"海岸哨兵"AI融合网络，俄乌战场杀伤链压缩至分钟级——AI实战化与主权可控成为并行主线。</p>
+  </section>
+
+  <!-- ============ 算力硬件 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">算 力 硬 件</div>
+
+    <article class="news-item" id="news-1">
+      <h2 class="news-title">亚马逊Trainium4正式对外销售：定价约为英伟达一半，剑指千亿美元芯片业务</h2>
+      <div class="news-meta">发布时间：2026-11-29（北京时间）　|　来源：Emergent / Present of AI　|　<a href="https://presentofai.com/e/49484" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">亚马逊于11月29日正式发布Trainium4 AI芯片并首次开放对外销售，年底前交付客户数据中心，2027年全面放量。CEO贾西透露，若一直对外销售，该芯片业务年营收已达500亿美元，同比增速逾100%，2027年有望冲击1000亿美元；贝索斯将其列为继Prime、电商、AWS之后的第四大业务支柱。Trainium3定价2万至2.5万美元，约为英伟达GB200（5.3万美元）的一半，计入运营成本后实际节省约14%。Pinterest、Uber、纳斯达克、Anthropic与OpenAI均为已确认客户。亚马逊另以75亿美元收购Decart AI多数股权，补齐跨芯片兼容工具链，AI编程智能体则帮助其重建控制栈，削弱CUDA的锁定效应。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>Trainium4以"半价+开放外售"切入，标志自研ASIC对英伟达生态的侵蚀从云内走向独立商品，全球算力供应从单一GPU依赖转向多架构竞争。对我国而言：一是国产AI芯片出海的价格参照被进一步压低，需以能效与工具链完整度取胜；二是Anthropic、OpenAI同时握有谷歌TPU承诺并自建芯片团队，头部客户"多芯并用"成常态，国产芯片更应聚焦推理场景兼容层与迁移成本；三是台积电先进产能仍是共同瓶颈，提示国内须加快先进封装与HBM自主供给。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-2">
+      <h2 class="news-title">全球半导体企业市值突破15万亿美元：英伟达一家占约四分之一</h2>
+      <div class="news-meta">发布时间：2026-11-29（北京时间）　|　来源：腾讯新闻 / Visual Capitalist　|　<a href="https://news.qq.com/rain/a/20261129A07Y9C00?adChannelId=news_news_tech" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">据Visual Capitalist基于CompaniesMarketCap截至2026年11月的数据，全球半导体企业合计市值已超15万亿美元（约61.81万亿令吉）。英伟达以3.76万亿美元居首，一家独占约四分之一，甚至超过台积电与博通市值之和；台积电以1.95万亿美元列第二，博通1.58万亿美元居第三，前三家合计7.3万亿美元。博通受惠于客制化AI加速器与网络技术，2026财年第三季AI半导体营收167亿美元、同比增221%。亚洲供应链中，三星9671亿美元、SK海力士5960亿美元紧随其后，HBM需求带动存储厂受关注。同期台积电Q3营收467.2亿美元、同比增41.2%，2nm占晶圆收入比例由3%升至8%。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>市值高度集中反映AI算力需求正转化为设计、制造、存储、设备的全链条景气，但美台韩分别主导设计、先进制造与存储，我国在这些关键环节的市值与话语权仍不匹配。博通定制ASIC营收暴增221%，说明云厂商自研芯片正在分流英伟达份额，为我国国产AI芯片与ASIC设计公司提供了同类机会窗口；而2nm收入一季度内从3%升至8%，也提示先进制程迭代速度加快，国内需在主攻成熟制程规模化的同时，持续押注先进封装、HBM与设备材料的自主突破，避免被结构性差距固化。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-3">
+      <h2 class="news-title">OpenAI首款自研推理芯片Jalapeño曝光：每瓦性能称比Blackwell高1.5至1.9倍</h2>
+      <div class="news-meta">发布时间：2026-11-27（北京时间）　|　来源：TMT之家　|　<a href="https://tmthome.cn/articles/openai-jalapeno-chip" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">11月27日多家科技媒体报道，OpenAI首次公开自研芯片样貌。该芯片名为Jalapeño，与博通联合设计，为推理专用ASIC，采用台积电3纳米工艺、光罩级尺寸，从架构设计到流片仅约9个月，远快于行业18至24个月的惯例。官方给出的核心指标是每瓦性能比英伟达Blackwell高1.5至1.9倍，计划2026年底首批部署，微软将成为首个上线客户。切入推理而非训练，是因其长期算力消耗远大于训练、见效快且对软件生态依赖较低。需注意该数据为厂商口径，尚待第三方实测，实际表现高度依赖工作负载、序列长度与批量大小。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>OpenAI以"每瓦性能"而非峰值算力作宣传口径，印证AI竞争评价标准正从绝对算力转向能效与单位成本，与我国算力基础设施"降本增效"导向一致。9个月流片背后是AI工具加速芯片设计与成熟IP复用，提示国产芯片企业可借AI辅助设计缩短迭代周期。但Jalapeño绑定台积电3纳米与博通设计能力，我国在制程受限条件下，更应在推理专用架构、软件栈适配与国产HBM配套上形成系统级效率，避免单纯追逐峰值指标；同时头部模型公司自研ASIC的趋势，也为国产AI芯片切入模型厂商供应链提供了合作空间。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-4">
+      <h2 class="news-title">台积电先进封装面临新一轮洗牌：2027年高阶AI加速器85.8%仍由其封装</h2>
+      <div class="news-meta">发布时间：2026-11-27 09:41（北京时间）　|　来源：半导体行业观察 / DIGITIMES　|　<a href="https://www.163.com/dy/article/LCNV0BNR0511CPMT.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">研调机构DIGITIMES最新研究指出，2027年全球高阶云端AI加速器出货量预计达2600万颗，其中85.8%将采用台积电封装，CoWoS-L单一方案占整体出货量54.6%。2027年台积电CoWoS客户需求合计216.5万片、月均18万片，产能满载促使需求向日月光、矽品、艾克尔等OSAT厂外溢。客户结构亦在变化：英伟达仍是最大客户，但谷歌TPU放量带动博通、联发科CoWoS需求快速增长，两者2027年合计需求39.3万片，已接近英伟达同期新增的40万片。AMD服务器CPU Venice与英伟达Vera也开始规划由台积电与封测厂共同供应先进封装。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>先进封装正从"台积电独家瓶颈"演化为分工外溢的产业再洗牌，为我国封测企业切入高阶AI供应链提供了现实机会。国内OSAT厂可借外溢订单积累CoWoS类工艺经验，但需清醒看到85.8%份额仍牢牢掌握在台积电手中，外溢多为溢出量而非核心增量。更值得警惕的是博通、联发科因谷歌TPU快速逼近英伟达的封装需求，说明云厂商自研ASIC正在重塑算力格局——国产AI芯片若要在2027年后的产能争夺中占位，必须提前锁定先进封装与HBM配套资源，避免在产能排队中落于人后。</p>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- ============ 技术进展 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">技 术 进 展</div>
+
+    <article class="news-item" id="news-5">
+      <h2 class="news-title">上海AI Lab开源四维视觉基础模型π⁴：0.5B参数一次前向完成重建与跟踪</h2>
+      <div class="news-meta">发布时间：2026-11-29（北京时间）　|　来源：量子位 / 腾讯新闻　|　<a href="https://news.qq.com/rain/a/20261129A0DXS100" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">上海人工智能实验室物理智能中心开源四维视觉基础模型π⁴，参数量约0.5B，论文、推理代码与权重全部公开。模型接受未标定的单张照片、无序图像集合和视频，一次前向即可输出稠密三维几何、相机位姿与真实尺度；输入多帧时还能恢复二维、三维点轨迹并识别画面中的运动物体。技术上，几何分支沿用π³的无参考视图设计，运动分支复用同一套几何做跨帧匹配，两支共享图像编码器、各自用Loop Transformer解码以节省显存。训练样本最多64个视图，推理可一次送入上千张图。团队称其在论文列出的16项几何评测中综合排名第一。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>π⁴以0.5B参数实现重建、位姿估计与动态跟踪一体化并完全开源，体现我国科研机构在具身智能"视觉底座"上的工程化能力已具国际竞争力。四维（三维几何+时间）感知是机器人、自动驾驶与AR设备的共性基础能力，开源权重可显著降低国内下游企业研发门槛，避免在底层视觉模型上重复投入。需注意多机位长序列真实场景的精度与显存仍须按各自数据复测，产业落地不能仅凭榜单成绩；建议围绕国产算力平台完成适配，把开源优势转化为端侧部署优势，形成"模型开源—芯片适配—场景落地"的闭环。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-6">
+      <h2 class="news-title">仅凭匿名文字，Claude Fable 5.2猜出55.4%的ICML审稿人身份</h2>
+      <div class="news-meta">发布时间：2026-11-29（北京时间）　|　来源：量子位　|　<a href="https://www.qbitai.com/2026/11/513627.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">马里兰大学、西蒙弗雷泽大学、Google DeepMind与Pangram Labs的研究者，将ICML 2020的15136份匿名审稿意见逐份交给五个模型，只问"这是谁写的"。Claude Fable 5.2猜对55.4%，Opus 5.5为48.8%，Gemini 4 Argon为37.7%，GPT-6.1 Sol为22.3%，DeepSeek V4.1 Flash仅5.4%；换成398份其他会议的私人审稿意见后仍有56%，长篇常规评审达68%。对Reddit上一年发帖超500次的活跃用户，仅凭一条评论命中率达69%，低活跃用户则骤降至2%。研究者归因于预训练阶段记住的"文字指纹"，对自称熟悉的作者识别率达92%。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>该研究揭示大模型的"作者画像"能力已足以威胁匿名评审制度，而国产模型在该项上识别率显著偏低，既反映训练数据构成的差异，也提醒我国学术与科研治理需提前评估AI带来的身份推断风险。对国内科研界而言，一方面应尽快建立匿名评审的AI防护规范，如限制模型接触公开语料中的个人写作样本；另一方面，"文字指纹"本质是大模型记忆能力的副产品，我国在模型记忆与隐私评测方向的投入相对不足，建议将作者去标识化能力纳入国产模型的标准评测体系，避免在科研数据与知识产权竞争中处于被动。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-7">
+      <h2 class="news-title">8192张昇腾训出285B大模型：中国电信开源Xing4.1并公开32页训练手册</h2>
+      <div class="news-meta">发布时间：2026-11-28（北京时间）　|　来源：量子位 / 腾讯新闻　|　<a href="https://news.qq.com/rain/a/20261128A0EXE100" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">中国电信开源千亿级模型Xing4.1-Preview，全程使用8192张昇腾910C与昇思MindSpore训练，总参数2850亿、单token激活170亿，支持百万token上下文，主打代码编程与长程复杂Agent任务，并公开32页技术报告，涵盖架构选型、八千卡集群训练方案与Agent后训练方法。团队将总参数限定在3000亿以下、单token激活限定在200亿以下，以兼顾规划纠错能力与调用延迟。第三方评测中，该模型在SuperCLUE 2026年11月智能体场景得96.2分并列第三，距榜首仅0.4分；代码场景73.3分列第三，甩开第四名10分。目前权重已开放并提供API调用。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>这是国产软硬件体系首次把千亿级大模型训练的完整技术细节公开，意义远超一个模型本身——它证明"国芯训国模"在八千卡规模上可稳定运行，并给后来者提供了可照着施工的图纸。昇腾910C+MindSpore的端到端验证，显著降低国内企业采用国产算力训练大模型的心理门槛与迁移成本，对算力自主可控具有标杆意义。但榜单显示其智能体场景距榜首仅0.4分、代码场景仍落后头部模型，说明国产模型在长程Agent能力上仍有追赶空间。建议以此次开源为起点，推动国产算力—框架—模型的协同迭代形成标准范式，把单点突破转化为体系优势。</p>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- ============ 商业动态 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">商 业 动 态</div>
+
+    <article class="news-item" id="news-8">
+      <h2 class="news-title">Anthropic上市历险记：1.5万亿美元定价实验，首日蒸发1897亿市值</h2>
+      <div class="news-meta">发布时间：2026-11-29（北京时间）　|　来源：腾讯新闻　|　<a href="https://news.qq.com/rain/a/20261129A0725400" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">11月19日Anthropic以每股83美元登陆纳斯达克，开盘111.50美元、盘中最高115.10美元、收盘97.17美元，按总股本计收盘市值约1.27万亿美元，完全稀释口径约1.76万亿美元；开盘不到半小时1897亿美元市值消失。叠加260亿美元同步私募，交易总规模约1073.4亿美元，超过SpaceX六月纪录。这是首家向公开市场摊开账本的前沿模型公司：2026年前三季度营收332.42亿美元、同比增1206%，但净亏损1040亿美元，第三季营收环比增速已从二季度144%降至47%。截至11月25日市值回撤至约1.1万亿美元，七位创始人合计套现近20亿美元。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>Anthropic成为首家接受公开市场每日审判的前沿模型公司，其定价从"叙事驱动"转向"财报驱动"，为全球AI资产建立首个公开可比锚点。对我国AI企业有双重含义：一级市场高估值终将面临收入兑现与现金流检验，国内大模型公司在融资节奏上更需警惕估值与商业化能力的错配；同时美股定价逻辑外溢将影响全球资本对中国AI资产的风险偏好。其增长环比放缓与9009亿美元算力承诺同时出现，提示"算力军备竞赛"的财务可持续性已成行业共同考题，我国算力投资更应强调利用率与真实业务回报。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-9">
+      <h2 class="news-title">DeepSeek新增增值电信业务并完成新一轮融资，投后估值约6155亿元</h2>
+      <div class="news-meta">发布时间：2026-11-29（北京时间）　|　来源：腾讯新闻　|　<a href="https://news.qq.com/rain/a/20261129A0997F00" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">11月26日，DeepSeek运营主体杭州深度求索发生工商变更，经营范围新增"第一类增值电信业务、第二类增值电信业务"及货物与技术进出口，同日完成投资人变更与章程备案。此前11月17日该公司已新增股东杭州程砚企业管理咨询合伙企业。据报道，此轮融资募资规模约1000亿至1055亿元，投后估值约6155亿元；叠加2026年6月首轮约510亿元，两轮累计吸纳资金将超1500亿元，梁文锋直接及间接持股合计约67.42%，控制权未变。公司正规划内蒙古等地吉瓦级数据中心，并招聘芯片设计人才探索自研推理芯片，已开始筹备IPO。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>DeepSeek补齐增值电信牌照与进出口资质，意味着其从模型服务商向"算力—模型—服务"全链条平台演进，为后续API商业化、海外服务与数据中心运营扫清合规障碍。千亿级融资彰显国内资本对头部模型公司的长期押注，但估值已超出传统现金流模型，更接近对AGI可能性的期权定价，需警惕资本过热与商业化节奏脱节。公司同时招聘芯片设计人才、规划吉瓦级数据中心，反映"模型—算力"垂直整合已成头部共识；这与美国Model Lab自研ASIC的方向一致，我国在推理芯片与国产算力集群上的配套能力，将直接决定这1500亿元资金能否转化为可持续的技术竞争力。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-10">
+      <h2 class="news-title">软银整合约20家机器人被投企业入Robo HD，加码通用机器人基础模型</h2>
+      <div class="news-meta">发布时间：2026-11-27（北京时间）　|　来源：PANews　|　<a href="https://www.panewslab.com/zh/articles/01a21bc8-004e-7228-9ef0-4720be236455" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">软银正将约20家机器人相关被投企业集中纳入中间控股公司Robo HD，以推动技术、人才与商业资源共享协作。其机器人版图覆盖多个关键环节：基础模型领域重点押注Skild AI，该公司2026年1月完成软银领投的14亿美元C轮，估值超140亿美元，致力于开发跨硬件、跨任务的通用机器人基础模型；本体与工业领域持续加码由中国机器人专家陈兆芃创办的德国企业Agile Robots，11月12日其完成5亿美元F轮、估值85亿美元；此外软银还在洽谈以约60亿美元估值取得人形机器人企业1X Technologies控股权，此前已斥资28亿美元收购挪威仓储自动化企业AutoStore约40%股权。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>软银以控股平台整合被投企业，反映机器人产业正从"单点投资"进入"体系化卡位"阶段，通用基础模型+本体制造+工业落地的组合成为竞争关键。对我国机器人产业而言，Skild AI的跨硬件基础模型路线与Agile Robots的工业场景积累都具参照价值——前者提示通用模型可能成为产业链利润分配的核心环节，后者说明中国人才在海外具身智能创业中扮演重要角色。国内企业在硬件本体与供应链成本上具备优势，但需在通用控制模型与大规模真实数据闭环上补强，避免在软银式生态整合中被定位于低附加值代工环节；同时应警惕海外资本通过控股平台整合形成的议价优势。</p>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- ============ 政策风向 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">政 策 风 向</div>
+
+    <article class="news-item" id="news-11">
+      <h2 class="news-title">《天津市数据条例》通过：2027年1月1日起施行，设专章规范数据流通与安全</h2>
+      <div class="news-meta">发布时间：2026-11-27 19:40（北京时间）　|　来源：国家数据局　|　<a href="https://www.nda.gov.cn/sjj/swdt/dfdt/1127/20261127194051984062960_pc.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">《天津市数据条例》已由天津市第十八届人大常委会第二十九次会议于11月27日通过，自2027年1月1日起施行。条例共十章，涵盖总则、数据权益、数据资源、数据流通、赋能发展、合作交流、数据安全、保障措施与法律责任，明确公共数据、政务数据的界定范围，并规定市和区人民政府应将数据工作纳入国民经济和社会发展规划、制定促进政策、统筹资金支持。条例同时明确网信部门统筹协调网络数据安全、个人信息保护与数据跨境流动监管，公安机关、国家安全机关在各自职责范围内依法负责数据安全监督管理，坚持统筹协调、融合创新、赋能发展、保障安全的原则。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>天津以地方性法规形式系统搭建数据制度框架，是国家数据局近期推动数据要素市场化配置的落地样本，也为AI训练数据的合法获取提供了制度确定性。对我国AI产业而言，数据权属与流通规则的清晰化，直接关系到企业级数据、公共数据能否合规进入训练与推理环节，是释放数据要素价值的前提；条例对数据跨境流动的监管安排，也与大模型出海的合规需求相衔接。建议国内AI企业在地方试点中积极参与数据产权登记与授权使用实践，同时关注不同区域规则差异带来的合规成本，在训练数据来源、授权链条与审计留痕上提前建立可验证的证据体系。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-12">
+      <h2 class="news-title">"十五五"时期我国将深化拓展"人工智能+"行动，聚焦"险脏累繁难"场景攻关</h2>
+      <div class="news-meta">发布时间：2026-11-27（北京时间）　|　来源：央视网 / 信用南通　|　<a href="https://xyb.nantong.gov.cn/xynt/xdss/content/7ed7b4fe-2a8e-4c5f-b8e1-8e03acd7293a.htm" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">据国家发展改革委11月27日消息，"十五五"时期我国将以落地应用牵引技术创新，深化拓展"人工智能+"行动。具体包括：组织"人工智能+"应用攻关，优先聚焦矿山开采、高空作业、应急救灾等"险、脏、累、繁、难"场景，通过人工智能解决行业痛点；持续推动制造、能源、交通、医疗等国家人工智能应用中试基地建设，针对行业应用共性问题统筹算力、模型、数据等要素供给，加快标准制定和应用推广，降低人工智能行业落地门槛。同时健全"人工智能+"政策体系与治理规则体系，优化监管环境，积极应对人工智能对社会的影响，推动人工智能以人为本、向上向善。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>政策明确以"险脏累繁难"场景为攻关优先级，意味着"人工智能+"从通用能力比拼转向以真实行业痛点牵引技术迭代，与全球AI竞争中"应用落地决定商业价值"的趋势一致。对国内企业而言，中试基地建设与算力、模型、数据的统筹供给，将显著降低AI落地门槛，中小厂商可借行业共性平台切入垂直场景，避免在通用大模型上与头部正面消耗。值得关注的是政策同步强调治理规则与监管环境建设，预示我国在推动应用扩张的同时将加快AI安全与伦理制度建设，企业应提前在模型可解释性、数据合规与就业影响评估方面做好准备，把合规能力转化为行业准入门槛。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-13">
+      <h2 class="news-title">完善适应人工智能技术发展促进就业的措施：构建AI时代高频就业监测体系</h2>
+      <div class="news-meta">发布时间：2026-11-27（北京时间）　|　来源：学习时报 / 腾讯新闻　|　<a href="https://news.qq.com/rain/a/20261127A0AMI400" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">文章提出完善适应人工智能技术发展促进就业的系列措施：完善财税、金融优惠政策，加大对就业友好型AI应用企业的支持；健全AI发展评估、就业影响监测与政策评估机制，加快构建覆盖岗位变动、技能供需、就业质量的高频监测体系，分行业、分区域设置预警阈值与政策触发规则；在重大政策制定与项目落地中同步开展岗位创造、失业风险与就业质量影响评估。构建适应智能时代的人才培养体系，将AI通识教育、数字素养纳入国民教育，增设"人工智能+X"复合型专业；建立终身职业技能培训体系，推行"人工智能+"模块化培训与微证书认证，建设全国互认的AI培训体系。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>该政策信号表明我国AI治理正从"技术推广"扩展到"就业影响"的前瞻性制度设计，高频监测+预警阈值+政策触发的组合，意在把AI对劳动市场的冲击纳入可调控范围。对我国AI产业而言，"就业友好型"指标嵌入产业政策与财政资金评价，意味着能创造岗位、赋能劳动者的应用将获得更明确的政策倾斜，企业级AI、行业智能体与职业培训赛道迎来确定性机会。同时，"人工智能+X"复合型专业与全国互认培训体系，有助于缓解MIT与微软研究院报告所揭示的初级岗位萎缩问题。企业应在产品设计中主动嵌入人机协作与技能升级导向，把政策要求转化为市场差异化优势。</p>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- ============ 国防应用 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">国 防 应 用</div>
+
+    <article class="news-item" id="news-14">
+      <h2 class="news-title">西媒：俄乌战场凸显新兴技术重要性，星链与Palantir将杀伤链压缩至分钟级</h2>
+      <div class="news-meta">发布时间：2026-11-29（北京时间）　|　来源：参考消息 / 西班牙《防务》月刊　|　<a href="https://news.qq.com/rain/a/20261129A06O7500" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">西班牙国防参谋部部队发展局局长弗里亚斯·桑切斯在第五届欧盟未来论坛上指出，低轨卫星通信与人工智能已成为作战不可或缺的能力，"问题已不在于它们是否带来优势，而是没有这两项技能，军队就无法在现代战场生存"。他以美国"星链"和Palantir为例，说明数千架无人机提供的信息如何被传输和处理：从发现目标到实施打击的周期已从约72小时压缩至几分钟，单日传输数据达数十太字节。他还谈及人类介入自主武器的不同程度，并强调加快决策不能绕开国际法，军事指挥层仍须对系统行为负责。"红队盾牌"公司CEO丘利利亚则批评欧洲在防御微型无人机上准备不足，主张传感器与效应器结合、方案随威胁升级。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>该报道来自北约成员国军方高层，明确把星链+AI情报处理视为现代战争生存的"必选项"，并给出杀伤链从72小时压缩到分钟级的量化描述，对我国国防信息化建设具有直接参照价值。一方面，战场感知—传输—决策—打击的实时闭环正成为体系对抗核心，自主目标识别与多源情报融合的重要性持续上升；另一方面，欧洲反思对美技术依赖、强调"数据主权与人力问责"，提示我国在推进军事AI应用时须同步建立自主可控链路与人类监督机制。无人蜂群与低成本反无人机的攻防博弈，也将是近期装备建设的重点方向，需兼顾成本与抗干扰能力。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-15">
+      <h2 class="news-title">美海岸警卫队构建AI融合"海岸哨兵"网络，纳入Palantir的Maven智能系统</h2>
+      <div class="news-meta">发布时间：2026-11-28（北京时间）　|　来源：The Defense Post / DefenseScoop　|　<a href="https://thedefensepost.com/2026/11/28/coast-guard-coastal-sentinel/" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">美国海岸警卫队正在建设名为"Coastal Sentinel"（海岸哨兵）的AI驱动网络，将其传感器与合作伙伴机构的数据源融合为一张实时态势图，供一线人员使用。该网络出自本月发布的《部队设计：锻造未来》报告，报告称海岸警卫队"必须大幅压缩决策周期并提高其准确性"。更新后的部队设计文件还列入Palantir的Maven Smart System等工具，以加快决策速度。此前DefenseScoop于11月25日对该报告作了报道。这一动作延续了美军将商业AI决策系统嵌入各军种日常作战与执法流程的趋势，也显示Maven系统正从情报分析向更广泛的态势感知与指挥决策场景扩展。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>海岸警卫队把AI态势融合从情报分析扩展到执法与海上搜救等准军事场景，说明美军AI应用正从"情报辅助"走向"全领域决策中枢"，Maven系统已成为跨军种标准配置。对我国而言，近海维权、海上执法与搜救同样面临多源异构数据实时融合的需求，建设自主可控的海上态势融合平台具有现实紧迫性。同时应注意到，美方通过采购商业AI产品快速形成能力、并以"决策周期压缩"为核心指标的做法，值得我国在军民融合与装备建设节奏上借鉴；但商业系统的数据主权与战时可维护性风险，也须在方案设计中前置考虑，避免关键能力受制于外部供应商。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-16">
+      <h2 class="news-title">波兰斥资3亿美元与Palantir签五年军事AI合同，密钥与数据全部由军方掌控</h2>
+      <div class="news-meta">发布时间：2026-11-27（北京时间）　|　来源：路透社 / 彭博社　|　<a href="https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">11月27日，波兰国防部长科西尼亚克-卡梅什宣布，波兰与Palantir签署为期五年、价值约3亿美元的合同，采购基于Maven Smart System的军事决策支持软件。该系统整合无人机、卫星与雷达数据，辅助指挥官研判战场态势。波方强调，所有密钥、服务器与信息均归波兰武装部队独家所有，Palantir无权接触机密军事数据与加密密钥。波兰自2025年起与Palantir合作，此前签有AI、信息技术与网络安全谅解备忘录。国防部长称此举是波兰军事能力的"分水岭时刻"；彭博社指出，这与此前部分欧洲盟友减少依赖美国技术的主张相悖。消息公布后Palantir股价一度上涨约5%。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>这是Palantir Maven系统继北约、美军、英国、乌克兰之后的又一北约东翼国家落地，3亿美元五年合约虽不算巨额，却标志着欧洲军方开始以多年期合同采购AI决策工具，且"数据主权归本国军队"成为核心条款。对我国而言两点值得高度关注：其一，Maven系统正成为北约体系内的事实标准，其在波兰的部署将提升东翼方向的态势感知与决策效率；其二，波兰坚持密钥与数据本地掌控的做法，反映各国对商业AI厂商介入敏感军事领域的警惕，我国在对外输出防务AI能力时同样需要设计可信的数据隔离方案。国内相关企业可关注北约体系外市场的差异化机会，以合规与主权可控作为竞争抓手。</p>
+      </div>
+    </article>
+
+  </div>
+
+  <nav class="issue-nav">
+      <a class="nav-item nav-prev" href="2026-11-27.html"><svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><path d="M9.5 3L4.5 7.5L9.5 12M4.8 7.5H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>上一期 · 11月27日</span></a>
+      <a class="nav-item nav-index" href="../archive/2026.html">
+        <svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><path d="M2.5 3.5h10M2.5 7.5h10M2.5 11.5h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>2026 年归档</span>
+      </a>
+      <span class="nav-item nav-disabled">下一期 · 尚未发布</span>
+      <a class="nav-item nav-rss" href="../feed.xml">
+        <svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><circle cx="3.2" cy="11.8" r="1.4" fill="currentColor"/><path d="M2.4 7.6a5 5 0 015 5M2.4 4a8.6 8.6 0 018.6 8.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg>
+        <span>RSS</span>
+      </a>
+    </nav>
+
+  <footer class="footer">
+    本速报由 AI 自动检索公开信源并生成，仅供研究参考。原始新闻版权归原媒体所有，点击标题下方链接可阅读原文。<br>
+    智武防务人工智能每日速报 · GLOBAL AI DAILY · 聚焦中国视角
+  </footer>
+
+</div>
+</body>
+</html>
