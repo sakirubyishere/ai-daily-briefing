@@ -5,8 +5,16 @@
     <link>https://sakirubyishere.github.io/ai-daily-briefing/</link>
     <description>全球人工智能每日动态综述，五大分类，聚焦中国视角</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://sakirubyishere.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>两大AI巨头同日呼吁“AI限速”：Anthropic宣布下一代模型预训练至少推迟六周</title>
+      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-01.html</link>
+      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-01.html</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0800</pubDate>
+      <description>本期共 16 条。算力硬件 3；技术进展 4；商业动态 3；政策风向 3；国防应用 3</description>
+      <category>2026年12月1日</category>
+    </item>
     <item>
       <title>俄乌战场凸显新兴技术重要性，星链与Palantir将杀伤链压缩至分钟级</title>
       <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-11-30.html</link>
