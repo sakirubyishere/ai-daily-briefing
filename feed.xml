@@ -5,8 +5,16 @@
     <link>https://sakirubyishere.github.io/ai-daily-briefing/</link>
     <description>全球人工智能每日动态综述，五大分类，聚焦中国视角</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://sakirubyishere.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>英伟达华盛顿GTC连发15项公告：5000亿美元美国AI基建与太空算力平台Kyber Galaxy</title>
+      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-02.html</link>
+      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-02.html</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+      <description>本期共 16 条。算力硬件 3；技术进展 4；商业动态 3；政策风向 3；国防应用 3</description>
+      <category>2026年12月2日</category>
+    </item>
     <item>
       <title>两大AI巨头同日呼吁“AI限速”：Anthropic宣布下一代模型预训练至少推迟六周</title>
       <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-01.html</link>
