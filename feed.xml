@@ -5,8 +5,16 @@
     <link>https://sakirubyishere.github.io/ai-daily-briefing/</link>
     <description>全球人工智能每日动态综述，五大分类，聚焦中国视角</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://sakirubyishere.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>摩尔线程完成国产GPU单集群两万卡交付，国产算力跨过规模化门槛</title>
+      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-08.html</link>
+      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-08.html</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+      <description>本期共 16 条。算力硬件 3；技术进展 4；商业动态 3；政策风向 3；国防应用 3</description>
+      <category>2026年12月8日</category>
+    </item>
     <item>
       <title>英伟达推迟提交季报并指责自身高层，治理风险受关注</title>
       <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-07.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 28 Oct 2026 08:00:00 +0800</pubDate>
       <description>本期共 17 条。算力硬件 4；技术进展 3；商业动态 3；政策风向 3；国防应用 4</description>
       <category>2026年10月28日</category>
-    </item>
-    <item>
-      <title>美国防部加速自主武器列装，拟投约500亿美元大举扩张</title>
-      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-10-27.html</link>
-      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-10-27.html</guid>
-      <pubDate>Tue, 27 Oct 2026 08:00:00 +0800</pubDate>
-      <description>本期共 15 条。算力硬件 3；技术进展 3；商业动态 3；政策风向 3；国防应用 3</description>
-      <category>2026年10月27日</category>
     </item>
   </channel>
 </rss>
