@@ -5,8 +5,16 @@
     <link>https://sakirubyishere.github.io/ai-daily-briefing/</link>
     <description>全球人工智能每日动态综述，五大分类，聚焦中国视角</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://sakirubyishere.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>海光信息本月将发布国产高端GPU深算四号，超节点性能对标国际旗舰</title>
+      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-09.html</link>
+      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-09.html</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0800</pubDate>
+      <description>本期共 16 条。算力硬件 3；技术进展 5；商业动态 4；政策风向 2；国防应用 2</description>
+      <category>2026年12月9日</category>
+    </item>
     <item>
       <title>摩尔线程完成国产GPU单集群两万卡交付，国产算力跨过规模化门槛</title>
       <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-08.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 29 Oct 2026 08:00:00 +0800</pubDate>
       <description>本期共 16 条。算力硬件 3；技术进展 2；商业动态 4；政策风向 4；国防应用 3</description>
       <category>2026年10月29日</category>
-    </item>
-    <item>
-      <title>台积电拟上调基板晶圆级封装报价，AI芯片成本承压</title>
-      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-10-28.html</link>
-      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-10-28.html</guid>
-      <pubDate>Wed, 28 Oct 2026 08:00:00 +0800</pubDate>
-      <description>本期共 17 条。算力硬件 4；技术进展 3；商业动态 3；政策风向 3；国防应用 4</description>
-      <category>2026年10月28日</category>
     </item>
   </channel>
 </rss>
