@@ -5,8 +5,16 @@
     <link>https://sakirubyishere.github.io/ai-daily-briefing/</link>
     <description>全球人工智能每日动态综述，五大分类，聚焦中国视角</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://sakirubyishere.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>DeepSeek被曝寻求2500亿美元估值IPO，拟明年2月初前递交上海上市申请</title>
+      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-11.html</link>
+      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-11.html</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
+      <description>本期共 15 条。算力硬件 3；技术进展 3；商业动态 4；政策风向 3；国防应用 2</description>
+      <category>2026年12月11日</category>
+    </item>
     <item>
       <title>中国信通院12月“方升”评测出炉：MiniMax M4成前十唯一国产大模型</title>
       <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-10.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 02 Nov 2026 08:00:00 +0800</pubDate>
       <description>本期共 16 条。算力硬件 3；技术进展 4；商业动态 4；政策风向 2；国防应用 3</description>
       <category>2026年11月2日</category>
-    </item>
-    <item>
-      <title>F-22首次在座舱内指挥YFQ-44A“狂怒”：CCA指挥控制试验迈出关键一步</title>
-      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-10-30.html</link>
-      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-10-30.html</guid>
-      <pubDate>Fri, 30 Oct 2026 08:00:00 +0800</pubDate>
-      <description>本期共 16 条。算力硬件 2；技术进展 5；商业动态 2；政策风向 4；国防应用 3</description>
-      <category>2026年10月30日</category>
     </item>
   </channel>
 </rss>
