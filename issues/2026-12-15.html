@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="headline" content="DeepSeek开源V4.1-Flash-1214：英伟达与昇腾联合训练，电脑操作能力大幅跃升">
+<meta name="idx-title" content="DeepSeek新模型开源，英伟达与昇腾联合训练">
+<title>智武防务人工智能每日速报 — 2026年12月15日</title>
+<style>
+  :root{
+    --paper:#f3ead3;
+    --paper-edge:#e2d4b0;
+    --ink:#262019;
+    --ink-soft:#564b3c;
+    --red:#7c1f1f;
+    --rule:#262019;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:#cdbf9e;
+    background-image:radial-gradient(circle at 50% 0%, #d8caa6 0%, #c2b389 100%);
+    font-family:"Noto Serif SC","Songti SC",STSong,SimSun,Georgia,"Times New Roman",serif;
+    color:var(--ink);
+    padding:40px 14px 64px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .paper{
+    max-width:860px; margin:0 auto;
+    background:var(--paper);
+    background-image:
+      repeating-linear-gradient(0deg, rgba(120,90,40,.018) 0 2px, transparent 2px 4px);
+    padding:50px 54px 60px;
+    box-shadow:0 14px 48px rgba(40,25,10,.45);
+    border:1px solid var(--paper-edge);
+    position:relative;
+  }
+  .paper::after{
+    content:""; position:absolute; inset:0; pointer-events:none;
+    box-shadow:inset 0 0 60px rgba(90,60,20,.18);
+  }
+
+  /* ===== 板头 ===== */
+  .masthead{ text-align:center; border-bottom:3px double var(--rule); padding-bottom:14px; }
+  .masthead .kicker{
+    font-size:12px; letter-spacing:8px; color:var(--ink-soft);
+    text-transform:uppercase; margin-bottom:10px;
+  }
+  .masthead .title{
+    font-size:44px; font-weight:900; letter-spacing:7px; margin:0;
+    line-height:1.12; color:var(--ink);
+    text-shadow:0 1px 0 rgba(255,255,255,.25);
+  }
+  .masthead .sub{
+    font-size:13px; letter-spacing:5px; color:var(--ink-soft);
+    margin-top:8px;
+  }
+  .dateline{
+    display:flex; justify-content:space-between; align-items:center;
+    font-size:12.5px; letter-spacing:2px; color:var(--ink-soft);
+    border-bottom:1px solid var(--rule); padding:7px 2px; margin-top:10px;
+  }
+  .dateline .edition{ color:var(--red); font-weight:700; letter-spacing:3px; }
+
+  /* ===== 今日新闻速览 ===== */
+  .overview{
+    border:1.5px solid var(--rule); padding:16px 20px; margin:22px 0 8px;
+    background:rgba(124,31,31,.045);
+  }
+  .overview h3{
+    margin:0 0 10px; font-size:16px; letter-spacing:6px; text-align:center;
+    color:var(--red);
+  }
+  .overview p{ margin:0; font-size:14.5px; line-height:1.95; text-align:justify; }
+
+  /* ===== 类别分栏 ===== */
+  .cat-section{ margin-top:6px; }
+  .cat-head{
+    text-align:center; margin:30px 0 6px; font-size:18px; font-weight:800;
+    letter-spacing:6px; color:var(--ink);
+  }
+  .cat-head::before, .cat-head::after{
+    content:"◆"; color:var(--red); font-size:11px; margin:0 12px; vertical-align:middle;
+  }
+
+  /* ===== 新闻模块 ===== */
+  .news-item{ border-top:1px solid var(--rule); padding:16px 0 18px; }
+  .news-item:first-of-type{ border-top:none; }
+  .news-title{ font-size:21px; font-weight:800; margin:2px 0 7px; line-height:1.38; }
+  .news-meta{
+    font-size:12px; color:var(--ink-soft); font-style:italic;
+    margin-bottom:11px; letter-spacing:.4px;
+  }
+  .news-meta a{ color:var(--red); text-decoration:underline; }
+  .news-brief{ font-size:14.5px; line-height:1.98; text-align:justify; margin:0 0 13px; }
+  .news-value{
+    border-left:3px solid var(--red); padding:7px 0 7px 15px;
+    background:rgba(124,31,31,.05);
+  }
+  .news-value .vlabel{
+    font-weight:800; color:var(--red); font-size:14px; letter-spacing:1px;
+  }
+  .news-value p{ margin:7px 0 0; font-size:13.5px; line-height:1.95; text-align:justify; }
+
+  .empty{ font-size:13.5px; color:var(--ink-soft); font-style:italic; text-align:center; padding:14px 0; }
+
+  /* ===== 页脚 ===== */
+  .footer{
+    border-top:3px double var(--rule); margin-top:34px; padding-top:12px;
+    text-align:center; font-size:11px; color:var(--ink-soft); letter-spacing:1px; line-height:1.8;
+  }
+  @media (max-width:600px){
+    .paper{ padding:32px 22px 40px; }
+    .masthead .title{ font-size:32px; letter-spacing:3px; }
+  }
+</style>
+
+<style id="issue-nav-style">
+.issue-nav{
+  display:flex;align-items:center;justify-content:center;gap:16px;
+  margin:34px 0 4px;padding:20px 0;border-top:1px solid #262019;border-bottom:1px solid #262019;
+  font-family:"Noto Serif SC","Songti SC",STSong,SimSun,Georgia,serif;
+}
+.issue-nav .nav-item{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:12px 18px;border:1px solid #C9B78E;background:#EDE2C6;
+  color:#7C1F1F;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:1px;
+  white-space:nowrap;transition:background .15s,color .15s;
+}
+.issue-nav .nav-item:hover{background:#262019;color:#F3EAD3;}
+.issue-nav .nav-index{background:#262019;border-color:#262019;color:#F3EAD3;letter-spacing:2px;}
+.issue-nav .nav-index:hover{background:#7C1F1F;border-color:#7C1F1F;color:#F3EAD3;}
+.issue-nav .nav-rss{background:transparent;border-color:#D8CBAA;color:#8A7B63;letter-spacing:1px;}
+.issue-nav .nav-rss:hover{background:#EDE2C6;border-color:#C9B78E;color:#7C1F1F;}
+.issue-nav .nav-disabled{color:#8A7B63;background:transparent;border-color:#D8CBAA;cursor:default;}
+.issue-nav .nav-disabled:hover{background:transparent;color:#8A7B63;}
+@media (max-width:600px){
+  .issue-nav{flex-wrap:wrap;gap:10px;}
+  .issue-nav .nav-item{font-size:12px;padding:10px 14px;}
+}
+</style>
+</head>
+<body>
+<div class="paper">
+
+  <!-- ============ 板头 ============ -->
+  <header class="masthead">
+    <div class="kicker">Global Artificial Intelligence Daily</div>
+    <h1 class="title">智武防务人工智能每日速报</h1>
+    <div class="sub">全 球 人 工 智 能 动 态 综 述</div>
+  </header>
+  <div class="dateline">
+    <span>2026年12月15日　星期二</span>
+    <span class="edition">每 日 一 刊 · 手 动 生 成</span>
+  </div>
+
+  <!-- ============ 今日新闻速览 ============ -->
+  <section class="overview">
+    <h3>今 日 新 闻 速 览</h3>
+    <p>本期覆盖12月14日全天，"国模国芯"突破与算力管制加码并行。算力侧，海光正式发布深算四号DCU及超节点方案，英伟达对海外区域云商改推GPU"只租不卖"，PALIT推出1 PFLOPS的RTX Spark迷你主机。模型侧，DeepSeek开源V4.1-Flash-1214，以英伟达GPU与昇腾950DT联合训练、并行工具调用与电脑操作能力成为最大亮点，并首披自递归训练方法。资本侧，Anthropic获九大行密集唱多却面临3亿股解禁，OpenAI冲刺2027年IPO却遇收入停滞、拟斥资80亿美元在得州新建数据中心。政策侧，商务部回应美对量子半导体新管制，中央财办定调纵深推进"人工智能+"。国防侧，珠海航展千架无人机蜂群攻防演示、美军"猎鹰打击"特遣部队等，显示无人作战加速走向体系化对抗。</p>
+  </section>
+
+  <!-- ============ 算力硬件 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">算 力 硬 件</div>
+
+    <article class="news-item" id="news-1">
+      <h2 class="news-title">海光信息正式发布"深算四号"DCU，以"芯片+超节点"对标国际旗舰</h2>
+      <div class="news-meta">发布时间：2026-12-14 晚间（北京时间）　|　来源：澎湃新闻 / 每日经济新闻　|　<a href="https://www.thepaper.cn/newsDetail_forward_34697304" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月14日晚，海光信息公告正式推出新一代深度计算处理器（DCU）"深算四号（DCU-4G）"及配套超节点系统设计方案。产品采用多芯粒架构，面向大模型训练、高通量推理及多智能体协作场景，拓展显存容量与带宽并在指令集层面专项增强。依托海光HSL总线协议，支持与海光CPU一致性互联，配合第二代Scale-up高速互连芯片支撑超节点设计，实现Prefill/Decode分离一体化部署。产品已完成内部功能测试与性能摸底，正向重点客户送样验证，尚未形成规模化销售收入；海光前三季度营收约149.55亿元，同比增长57.58%。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>这是12月上旬"被曝将于本月发布"后的正式落地，标志国产算力从"单卡对标"转向"系统级对标"。在单卡绝对算力仍有代差的约束下，海光试图以互连效率与系统集成建立差异化优势，与英伟达NVL72机柜级超节点范式正面竞争，并把P/D分离这一推理架构演进方向写入系统方案，契合训推混合负载需求。价值在于"CPU+DCU双芯协同+超节点"体系能力的构建；但需清醒看到产品仍处送样阶段、未形成收入，规模化交付、良率与软件生态适配才是真正考验，避免预期先行、产业落地滞后。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-2">
+      <h2 class="news-title">英伟达对海外区域云商推GPU"只租不卖"，以合规之名重构算力供应</h2>
+      <div class="news-meta">发布时间：2026-12-14（北京时间）　|　来源：腾讯新闻　|　<a href="https://news.qq.com/rain/a/20261214A09QWJ00" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月14日报道，英伟达CEO黄仁勋披露针对海外区域性云服务商的AI芯片供应策略调整：将直接出售GPU改为出租模式，在设备使用周期内由英伟达保留所有权，从下一代Vera Rubin架构服务器起实施。该计划不适用于美国大型科技公司，可能涉及CoreWeave、Nebius、Nscale及中国台湾地区GMI Cloud等。新模式要求云商接受定期现场审计、验证GPU物理位置、披露最终用户并确认其已获美国出口许可，实质是将硬件销售转为"硬件+合规服务+持续运营"的托管模式，把原本属于政府监管的职能前置到商业供应环节。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>这一转变以"出口合规"为名强化对算力流向的管控，标志获取先进AI算力的门槛从资本实力扩展到合规能力与资产运营能力。对我国而言，英伟达将美国本土客户与海外客户区别对待，暴露其以商业手段落实出口管制意图，进一步印证算力自主的紧迫性。短期看区域云商获取高端GPU难度上升、成本抬升；长期看将倒逼我国加快国产算力集群与软件生态建设，把"买得到"转为"用得好"。同时应警惕其"机队智能"追踪软件与情报共享机制形成的新一轮技术壁垒，在合规租赁这一新赛道上争取主动。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-3">
+      <h2 class="news-title">PALIT同德发布首款迷你主机，RTX Spark N1X把1 PFLOPS算力搬上桌面</h2>
+      <div class="news-meta">发布时间：2026-12-14（北京时间）　|　来源：网易 / IT之家　|　<a href="https://www.163.com/dy/article/LE55TH0T0552OI16.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月14日，显卡厂商同德（PALIT）正式发布旗下首款迷你主机，搭载英伟达RTX Spark N1X超级芯片，集成20核Grace CPU与配备6144个CUDA核心的Blackwell架构RTX GPU，FP4精度AI算力最高达1 PFLOPS，CPU与GPU共享最高128GB LPDDR5X统一内存，预装Windows 11。用户可通过LM Studio、Ollama本地运行大模型，借助原生CUDA支持评估Nemotron模型或用Unsloth微调。产品主打"桌面个人AI智能体"，可在本地读取项目文档、后台生成摘要，源文档与生成结果均留在设备内，无需上传云端。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>英伟达正把数据中心级Blackwell算力下放到桌面终端，"本地跑大模型+个人智能体"成为AI PC新形态，可能加速对传统台式机的渗透。对我国整机与芯片厂商而言，这既是华硕、机械革命等已切入赛道的机会，也意味着Arm+CUDA生态绑定进一步加深。国产厂商需在自主SoC、统一内存架构与端侧模型生态上同步卡位，避免在下一代AI终端的"算力—生态"双壁垒中被边缘化。同时应正视本地部署对数据隐私的价值，把"数据不出端"转化为国产AI终端的差异化卖点，并跟踪其散热与售价决定的真实竞争力。</p>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- ============ 技术进展 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">技 术 进 展</div>
+
+    <article class="news-item" id="news-4">
+      <h2 class="news-title">DeepSeek开源V4.1-Flash-1214：英伟达与昇腾联合训练，电脑操作能力大幅跃升</h2>
+      <div class="news-meta">发布时间：2026-12-14（北京时间）　|　来源：TechWeb / 网易　|　<a href="https://www.163.com/dy/article/LE4VB7G105119MAU.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月14日，DeepSeek宣布Flash系列迭代至V4.1-Flash-1214，网页端、App与API同步切换，调用方式与价格不变，权重以MIT协议在Hugging Face开源。模型约7630亿参数、100万Token上下文，通过英伟达GPU与昇腾950DT联合训练。相比1017版本，Terminal-Bench 4.1从38.9升至61.1、OSWorld V2.1从74.9升至83.3、SWE-sweep从4.9升至13.1。核心突破是并行工具调用大幅压缩端到端耗时，并首次专门训练CUA（电脑操作智能体）能力，可在用户授权后于后台操作电脑、读取屏幕完成长程任务，已适配DeepSeek Harness、Codex、Claude Code、OpenCode等框架。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>这是国产开源模型在Agent与电脑操作能力上的标志性跃升，且坚持开源与低价策略，为我国在智能体时代争取开发者生态提供抓手。"国模国芯"联合训练表明国产芯片已能参与前沿模型训练，具有产业链示范意义。需客观看待：跑分系厂商自测，仍与海外顶尖模型存在差距，OSWorld等为离线子集，第三方独立验证尚待跟进。价值在于把Agent能力优势与国产算力适配结合，在垂直行业形成不可替代的应用壁垒；同时保持对能力边界的审慎表述，把"能操作电脑"的自主性纳入权限切分与审计范畴，避免越权风险。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-5">
+      <h2 class="news-title">DeepSeek首披自递归训练RSI，用AI自动评测集迭代昇腾算子</h2>
+      <div class="news-meta">发布时间：2026-12-14（北京时间）　|　来源：南方财经网　|　<a href="https://www.sfccn.com/2026/12-15/xMMDE0MDdfMj233ODUxMA.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">DeepSeek在12月14日公告中披露，正使用自递归训练（RSI）方法训练下一代模型，该方式由AI自主生成智能评测集，今年下半年显著提升了多家前沿模型的智力水平。在国产算力生态迭代上，DeepSeek创新性地采用类似RSI思路迭代昇腾算子编写，构造两个内部评测集：Internal-RSI-Infra-Bench覆盖分布式并行、强化学习基础设施、Agent Harness开发与大规模集群故障排查；Internal-Ascend-Kernel-Bench专门评测在昇腾950DT计算卡上编写复杂算子的能力。公告称新版模型对算子编写、框架设计等自我训练所需能力进行了增强。同批信息显示昇腾2026年出货已突破100万片、支撑超40个头部模型原生预训练。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>把"AI自生成评测集"从模型能力训练延伸到国产算力算子开发，是一条以软件自动化破解硬件生态短板的新路径，对缓解国产芯片工具链薄弱具有方法论价值。价值在于形成"模型自我训练—算子自动优化—算力效率提升"的正循环，为追赶CUDA生态提供差异化思路：与其逐一手工适配，不如让模型参与算子生成与验证。昇腾百万片出货与40余个模型原生预训练，则是国产算力从"可用"走向"规模用"的工程证据。但RSI效果高度依赖初始评测集质量与验证闭环，须防止自我强化带来的偏差，并推动此类方法开源与标准化，形成行业共享的国产算力评测基准。</p>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- ============ 商业动态 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">商 业 动 态</div>
+
+    <article class="news-item" id="news-6">
+      <h2 class="news-title">Anthropic静默期结束获九大行密集唱多，3亿股解禁考验在即</h2>
+      <div class="news-meta">发布时间：2026-12-14（北京时间）　|　来源：财联社 / 网易　|　<a href="https://www.163.com/dy/article/LE4H8R2F05198CJN.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月14日，随着IPO后研究静默期结束，为Anthropic承销的高盛、摩根士丹利等至少九家券商首次覆盖该股并给予相当于"买入"的评级，目标价区间145至175美元，该股累计获33个"买入"、4个"持有"、无"卖出"。高盛将其从"前沿AI实验室"重定义为"规模化企业AI平台"，预计收入从2025年约46亿美元增至2027年约1361亿美元。Anthropic于11月19日以83美元发行价登陆纳斯达克，公开发行规模约935亿美元，为史上最大IPO，截至12月11日累计上涨约47%；但其3.03亿股限售股将于12月15日到期解禁，市场面临短期考验。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>密集唱多反映资本市场对"企业级AI平台"逻辑的认可——企业客户黏性强、变现效率高，被视为AI商业化的确定性路径。对我国而言，这一路径提示垂直与企业场景是国产大模型最现实的出口，应深耕高价值行业工作流而非通用模型扎堆。价值点在于：每投入1美元算力成本产生约1.77美元收入的B端效率，值得国内厂商纳入经营考核，避免陷入算力军备竞赛而忽视投入产出。同时需警惕海外AI巨头借IPO与指数纳入形成资本与数据双重锁定，我国资本市场在迎接AI企业上市时应完善估值与波动风险管理，并建立自主的AI商业成效评估体系。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-7">
+      <h2 class="news-title">OpenAI冲刺2027年上半年IPO：估值反弹至1.4万亿，年化收入却陷停滞</h2>
+      <div class="news-meta">发布时间：2026-12-14（北京时间）　|　来源：腾讯新闻 / 千龙网　|　<a href="https://news.qq.com/rain/a/20261214A0BILB00" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月14日消息，OpenAI已私下向业内人士透露，计划在2027年上半年完成IPO，力争最早明年初做好准备，估值将参考Anthropic。此前GPT-6.3 Astra发布后，OpenAI在Hyperliquid平台隐含估值反弹至约1.4万亿美元，较发布前上涨8.4%，但据《华尔街日报》引述内部数据，其年化收入自9月底触及500亿美元后陷入停滞，截至11月底仍约500亿美元，旗舰产品市场反应未如理想；GitHub、Jane Street等客户对高端版本的支出较上代同期下降约95%。同期Anthropic估值以约2万亿美元反超OpenAI的1.25万亿美元。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>"估值反弹但收入停滞"的背离，暴露前沿模型迭代的边际效应递减与价格战压力——企业客户更看重成本效益而非尖端性能。这对国产大模型是重要的预期校正：单靠堆参数、拼榜单难以为继，推理效率、成本控制与垂直场景黏性成为生死线。价值在于OpenAI已把"单任务成本"确立为新标杆，实质是为其生态锁定企业客户，我国厂商需在MoE稀疏化、推理加速与国产算力适配上同步发力，把成本优势建立在自主算力之上；同时警惕"隐性降价"挤压国产模型的商业化空间，加快在垂直行业形成不可替代的应用壁垒。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-8">
+      <h2 class="news-title">OpenAI拟斥资80亿美元在得州新建两座AI数据中心</h2>
+      <div class="news-meta">发布时间：2026-12-14（北京时间）　|　来源：BlockBeats / Semafor　|　<a href="https://www.theblockbeats.info/newsflash/352244" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">据Semafor 12月14日报道，OpenAI计划在美国得克萨斯州伊斯特兰县建设至少两座大型人工智能数据中心，每座投资额至少40亿美元，项目名为"Project Primrose"，计划占地3500英亩，土地向亿万富翁威尔克斯家族租赁。当地官员正考虑给予该项目为期10年的财产税减免优惠，作为交换，每座数据中心每年需支付600万美元。此举与OpenAI此前公布的算力扩张计划相呼应，显示其在模型竞争之外持续加码基础设施投入，以支撑未来大规模训练与推理需求。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>在收入停滞的同时仍以80亿美元加码数据中心，反映头部AI企业把算力规模视为长期竞争护城河，也印证"AI竞赛下半场在基础设施"的判断。对我国而言，这种"以资本开支换未来算力"的模式既是参照也是警示：需理性评估算力利用率与投资回报，避免重复建设与产能过剩，把资金投向真实算力交付与运维能力。价值点在于得州以税收优惠换取数据中心落地的地方招商思路值得借鉴——我国在推进"东数西算"与算力网建设时，可通过电价、土地与数据要素政策组合吸引产业集聚，把算力基建转化为区域智能经济的新增长极。</p>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- ============ 政策风向 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">政 策 风 向</div>
+
+    <article class="news-item" id="news-9">
+      <h2 class="news-title">商务部回应美对量子、半导体4类物项新增出口管制：将采取必要措施</h2>
+      <div class="news-meta">发布时间：2026-12-14（北京时间）　|　来源：央广网 / 澎湃新闻　|　<a href="https://www.cnr.cn/jingji/ycbd/20261214/t20261214_527903811.shtml" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月14日，商务部新闻发言人就美对量子、半导体领域相关物项实施出口管制答记者问。美东时间12月11日，美商务部在《联邦纪事》发布新规，对量子、半导体领域4类物项新增实施出口管制。商务部表示，美方泛化国家安全概念，滥用出口管制措施，一再将科技经贸问题政治化、武器化、工具化，破坏市场规则和国际经贸秩序，干扰全球科技创新合作和产业链供应链稳定畅通，损害包括中美两国企业在内的全球各国企业利益。中方将深入评估新规影响，敦促美方纠正错误做法，并将采取必要措施坚决维护自身正当权益。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>这是中方针对美方12月11日新规的正式回应，与此前涉国防授权法案的表态形成连贯立场。美方管制触角已从芯片成品延伸到量子计算与设计工具，呈现"小院高墙"持续加高态势。价值在于我国需把外部压力转化为全栈自主动力——加快EDA、量子计算工程支撑与先进半导体的国产攻关，同时通过多边机制揭露其破坏全球产业链的本质，争取国际社会与产业界支持。值得注意的是，中方措辞保留"深入评估"与"必要措施"空间，显示应对将精准克制、以我为主；相关企业应提前做好合规与供应链韧性预案，对远程算力、最终用户审查等新条款保持敏感度。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-10">
+      <h2 class="news-title">中央财办详解中央经济工作会议：纵深推进"人工智能+"行动</h2>
+      <div class="news-meta">发布时间：2026-12-14（北京时间）　|　来源：中国经济网　|　<a href="https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261215_3330484.shtml" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月14日，中央财办有关负责同志详解2026年中央经济工作会议精神时表示，坚持技术惠民、科技向善，推动人工智能赋能千行百业。要坚持统筹发展和安全，一方面着力夯实算力、数据、模型等基础底座，纵深推进"人工智能+"行动，拓展人工智能国际合作空间，释放技术红利；另一方面加强人工智能治理，始终坚持技术服务于人，有效减缓人工智能应用对就业收入等方面的影响。"人工智能+"已成为我国AI领域长期发展总框架，2025年国务院印发《关于深入实施"人工智能+"行动的意见》，明确到2027、2030、2035年的分阶段目标与重点行业方向。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>中央财办定调明确"发展与安全并重"的政策主线：既夯实算力、数据、模型底座，又把治理与就业影响纳入统筹，体现从"能力追赶"转向"应用牵引+风险可控"的成熟治理思路。价值在于我国依托全球最完整的产业体系与海量场景，可走"以用促研、应用反哺基础模型"的路径，避免技术研发与产业需求脱节。对产业而言，"人工智能+"分阶段目标与重点行业方向提供了明确市场预期；建议企业围绕制造业、城市治理等真实场景提供一体化能力，把场景优势转化为技术迭代优势，同时关注就业影响减缓要求带来的合规与社会责任议题，在扩充算力底座时同步提升利用率。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-11">
+      <h2 class="news-title">美国会拟立法限制中国企业远程访问美数据中心AI芯片算力</h2>
+      <div class="news-meta">发布时间：2026-12-14（北京时间）　|　来源：OFweek电子工程网 / The Information　|　<a href="https://ee.ofweek.com/2026-12/ART-8480-2801-30716407.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">据The Information及12月14日深度报道，美国国会计划通过立法限制中国企业远程访问美国境内数据中心部署的先进AI芯片。此前12月8日众议院、参议院同步放出《2027财年国防授权法案》两份草案，约束条款方向高度一致，管制范围不止海外第三方机房，美国本土服务器同样纳入监管。草案覆盖四大方向：芯片出口许可收紧、芯片溯源追踪、远程算力许可（生效后60天内出台细则，达算力阈值需申请许可）、半导体制造设备协同管控，并点名深紫外浸没光刻机、针对闭源模型提取攻击设置评估与制裁权限。与2022年BIS行政规则不同，此次经立法程序将上升为稳定法律约束。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>从拦截实体芯片到管制远程调用算力，美方正把AI封锁网最后的缺口补上，且以立法形式固化，政策不确定性与长期性显著上升。价值在于：远程算力许可阈值尚未写入众议院文本，后续细则才是真正的影响标尺，我国应密切跟踪并提前制定应对预案。这一动向与英伟达"只租不卖"形成呼应，说明限制算力流向已从企业行为上升为国家立法。我国需加快算力、模型、工具的自主闭环，以国产超节点集群与"国芯配国模"对冲封锁；同时通过多边机制揭露其滥用国家安全、破坏全球产业链的本质，并以对等反制维护企业正当权益。</p>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- ============ 国防应用 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">国 防 应 用</div>
+
+    <article class="news-item" id="news-12">
+      <h2 class="news-title">珠海航展千架无人机蜂群攻防演示：400架攻击对610架AI拦截</h2>
+      <div class="news-meta">发布时间：2026-12-14（北京时间）　|　来源：环球时报 / 网易　|　<a href="https://www.163.com/dy/article/LE3683H705527PMU.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月14日报道，本届珠海航展上，中国电子科技集团播放了一段无人机蜂群攻防演示视频：400架无人机组成攻击蜂群扑向一处战略设施，610架AI驱动的拦截无人机随即升空，以撞网、爆破与直接撞击等方式将来袭机群全部处置。这是中国远近程梯次反无人机体系的第三阶段展示，整套系统按远、中、近三层设计：远端负责预警探测与电子压制，中端以无人机群实施拦截，近端完成末端处置。演示中拦截无人机依靠AI自主识别目标并分配拦截任务，无需人工逐架操控，以"以量对量、以群对群"的方式消耗对方。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>400架攻击蜂群对610架AI拦截群的对抗演示，直观展示了低成本反蜂群作战的体系化思路——用可消耗的智能拦截集群对抗大规模无人机袭击，性价比显著优于传统防空导弹。价值在于AI自主目标识别与任务分配把人从逐架操控中解放出来，指挥重心上移到作战意图设定，与我军"体系融合、数智驱动"的航展主题一脉相承。需客观看待：演示视频属能力展示，实战效能仍须通过演训检验。建议持续强化低成本拦截、抗干扰通信与多源感知融合能力，把蜂群对抗的规模优势转化为可实战的防御体系，并关注攻防两端AI自主化带来的军控与伦理议题。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-13">
+      <h2 class="news-title">美军组建"猎鹰打击"特遣部队，推进空海潜多域无人协同</h2>
+      <div class="news-meta">发布时间：2026-12-14（北京时间）　|　来源：人民网军事频道　|　<a href="https://military.people.com.cn/n1/2026/1214/c1011-40850642.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">据12月14日报道，美军中央司令部于今年8月宣布组建"猎鹰打击"特遣部队，整合中东地区无人作战力量，打造空、海、潜多域装备并用和跨域协同的威慑力量。该部队在"蝎子打击"特遣部队基础上吸纳地区伙伴参与编组，突出多域单程攻击装备并用，将空中、水面、水下单程攻击无人装备同步纳入。此前美军已积累实战经验：今年2月"史诗狂怒"行动首次将低成本单程攻击无人机投入实战，7月出动3艘"海盗"无人艇袭击伊朗阿巴斯港海军基地。分析认为，该部队一旦形成协同能力，可依托多国编组在霍尔木兹海峡周边保持长期军事存在。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>"猎鹰打击"标志美军正把多域无人协同从概念推向常态化部署，其"多国联合编组+空海潜一体+低成本消耗"模式具有较强复制推广潜力，可能向其他战略方向扩散。价值在于该模式实质是磨合跨军种、跨国界的无人力量指挥协同，为智能化战争积累用兵经验，值得重点跟踪其任务分工与指挥链路；一旦在关键海峡形成持续存在，将显著增加对手识别、跟踪与拦截难度。我国应加快自主的无人集群编排与指挥控制软件建设，坚持开放架构降低集成成本，同时在反无人、导航压制与链路干扰等方向对标研究，把规模优势转化为体系作战能力。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-14">
+      <h2 class="news-title">印度研制千公里自杀无人机KAL，主打三模导航抗GPS干扰</h2>
+      <div class="news-meta">发布时间：2026-12-14（北京时间）　|　来源：腾讯新闻 / Defence Security Asia　|　<a href="https://news.qq.com/rain/a/20261214A07WYD00" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">据东南亚防务媒体Defence Security Asia 12月14日报道，印度IG Defence公司在拉贾斯坦邦博克兰试验场研制KAL一次性攻击无人机。该机带50公斤载荷、航程1000公里、滞空7至8小时，巡航时速160公里、最高200公里，升限5000米，由皮卡搭载斜轨火箭助推发射、无需跑道。导航采用卫星、惯导、视觉里程计三套系统，配抗干扰天线以应对卫星信号压制。公司称月产能可达100架、95%零件印度自造，阿曼已签出口合同。但报道指出，其全程1000公里飞行、实弹打靶精度与月产100架能力均未公开验证，印度军方亦无公开采购合同。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>KAL体现中等强国以"低成本、可消耗、抗干扰"思路填补导弹与小型无人机之间空档的趋势，1000公里射程对南亚方向构成潜在影响，但对高海拔边境的视觉导航可靠性存疑——雪山场景中前后图像相似易致定位偏差。价值在于其皮卡机动发射与三模导航组合，反映无人机正成为区域力量投送的"廉价选项"，扩散风险值得关注。我国应跟踪其突防精度与量产真实性，同时发挥在无人机谱系、抗干扰导航与低成本制造上的体系优势，在反无人机体系（探测、识别、软硬杀伤）上做好针对远程慢速目标的预案，把技术积累转化为可实战的能力。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-15">
+      <h2 class="news-title">俄副防长：被摧毁装备中近80%为无人系统战果</h2>
+      <div class="news-meta">发布时间：2026-12-14（北京时间）　|　来源：俄罗斯卫星通讯社　|　<a href="https://sputniknews.cn/20261214/1074638856.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月14日，俄罗斯国防部副部长克里沃鲁奇科在接受俄罗斯红星电视台采访时表示，被摧毁的乌军武器装备中约70%至80%是无人系统的战果，"大多数任务正是由无人系统执行的"。他指出，这一比例不仅来自"卢比孔"先进无人技术中心和无人系统第50旅，而是整个无人系统的共同战果，涵盖地面机器人系统、防空系统、无人攻击机和普通无人机；炮兵和航空兵也作出贡献，但无人系统居首位。这一表态从实战角度印证了无人装备在现代战场中主导地位持续上升。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>近80%的战果来自无人系统，是俄方对无人化战争现实的一手量化评估（需注意为单方口径、可能含宣传成分），客观上印证了"无人系统已成为战场主力"的趋势判断。价值在于这与珠海航展蜂群演示、美军"一人控群"探索形成三方呼应，说明主要军事力量正围绕无人集群作战竞速。对我国而言，一是要重视无人系统在侦察、打击、评估全链条中的体系价值，二是要发展低成本反无人与导航压制手段应对"廉价消耗"战法。建议结合实战数据持续研判无人系统的真实效能与局限，避免被单方战报误导，把资源投向体系化、可验证的能力建设，并坚持人在回路的审慎原则。</p>
+      </div>
+    </article>
+
+  </div>
+
+  <nav class="issue-nav">
+      <a class="nav-item nav-prev" href="2026-12-14.html"><svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><path d="M9.5 3L4.5 7.5L9.5 12M4.8 7.5H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>上一期 · 12月14日</span></a>
+      <a class="nav-item nav-index" href="../archive/2026.html">
+        <svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><path d="M2.5 3.5h10M2.5 7.5h10M2.5 11.5h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>2026 年归档</span>
+      </a>
+      <span class="nav-item nav-disabled">下一期 · 尚未发布</span>
+      <a class="nav-item nav-rss" href="../feed.xml">
+        <svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><circle cx="3.2" cy="11.8" r="1.4" fill="currentColor"/><path d="M2.4 7.6a5 5 0 015 5M2.4 4a8.6 8.6 0 018.6 8.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg>
+        <span>RSS</span>
+      </a>
+    </nav>
+
+  <footer class="footer">
+    本速报由 AI 自动检索公开信源并生成，仅供研究参考。原始新闻版权归原媒体所有，点击标题下方链接可阅读原文。<br>
+    智武防务人工智能每日速报 · GLOBAL AI DAILY · 聚焦中国视角
+  </footer>
+
+</div>
+</body>
+</html>
