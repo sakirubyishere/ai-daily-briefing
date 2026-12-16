@@ -5,8 +5,16 @@
     <link>https://sakirubyishere.github.io/ai-daily-briefing/</link>
     <description>全球人工智能每日动态综述，五大分类，聚焦中国视角</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://sakirubyishere.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>自主无人机竞赛提速：YFQ-44A等CCA机型完成实弹试射</title>
+      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-16.html</link>
+      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-16.html</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
+      <description>本期共 16 条。算力硬件 2；技术进展 3；商业动态 4；政策风向 3；国防应用 4</description>
+      <category>2026年12月16日</category>
+    </item>
     <item>
       <title>DeepSeek开源V4.1-Flash-1214：英伟达与昇腾联合训练，电脑操作能力大幅跃升</title>
       <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-15.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 05 Nov 2026 08:00:00 +0800</pubDate>
       <description>本期共 16 条。算力硬件 3；技术进展 3；商业动态 4；政策风向 3；国防应用 3</description>
       <category>2026年11月5日</category>
-    </item>
-    <item>
-      <title>传DeepSeek V5将采用华为芯片训练，首试国芯训国模</title>
-      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-11-04.html</link>
-      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-11-04.html</guid>
-      <pubDate>Wed, 04 Nov 2026 08:00:00 +0800</pubDate>
-      <description>本期共 15 条。算力硬件 3；技术进展 4；商业动态 4；政策风向 2；国防应用 2</description>
-      <category>2026年11月4日</category>
     </item>
   </channel>
 </rss>

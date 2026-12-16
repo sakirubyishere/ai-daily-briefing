@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="headline" content="自主无人机竞赛提速：YFQ-44A等CCA机型完成实弹试射">
+<meta name="idx-title" content="自主无人机竞赛提速：YFQ-44A等CCA机型完成实弹试射">
+<title>智武防务人工智能每日速报 — 2026年12月16日</title>
+<style>
+  :root{
+    --paper:#f3ead3;
+    --paper-edge:#e2d4b0;
+    --ink:#262019;
+    --ink-soft:#564b3c;
+    --red:#7c1f1f;
+    --rule:#262019;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:#cdbf9e;
+    background-image:radial-gradient(circle at 50% 0%, #d8caa6 0%, #c2b389 100%);
+    font-family:"Noto Serif SC","Songti SC",STSong,SimSun,Georgia,"Times New Roman",serif;
+    color:var(--ink);
+    padding:40px 14px 64px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .paper{
+    max-width:860px; margin:0 auto;
+    background:var(--paper);
+    background-image:
+      repeating-linear-gradient(0deg, rgba(120,90,40,.018) 0 2px, transparent 2px 4px);
+    padding:50px 54px 60px;
+    box-shadow:0 14px 48px rgba(40,25,10,.45);
+    border:1px solid var(--paper-edge);
+    position:relative;
+  }
+  .paper::after{
+    content:""; position:absolute; inset:0; pointer-events:none;
+    box-shadow:inset 0 0 60px rgba(90,60,20,.18);
+  }
+
+  /* ===== 板头 ===== */
+  .masthead{ text-align:center; border-bottom:3px double var(--rule); padding-bottom:14px; }
+  .masthead .kicker{
+    font-size:12px; letter-spacing:8px; color:var(--ink-soft);
+    text-transform:uppercase; margin-bottom:10px;
+  }
+  .masthead .title{
+    font-size:44px; font-weight:900; letter-spacing:7px; margin:0;
+    line-height:1.12; color:var(--ink);
+    text-shadow:0 1px 0 rgba(255,255,255,.25);
+  }
+  .masthead .sub{
+    font-size:13px; letter-spacing:5px; color:var(--ink-soft);
+    margin-top:8px;
+  }
+  .dateline{
+    display:flex; justify-content:space-between; align-items:center;
+    font-size:12.5px; letter-spacing:2px; color:var(--ink-soft);
+    border-bottom:1px solid var(--rule); padding:7px 2px; margin-top:10px;
+  }
+  .dateline .edition{ color:var(--red); font-weight:700; letter-spacing:3px; }
+
+  /* ===== 今日新闻速览 ===== */
+  .overview{
+    border:1.5px solid var(--rule); padding:16px 20px; margin:22px 0 8px;
+    background:rgba(124,31,31,.045);
+  }
+  .overview h3{
+    margin:0 0 10px; font-size:16px; letter-spacing:6px; text-align:center;
+    color:var(--red);
+  }
+  .overview p{ margin:0; font-size:14.5px; line-height:1.95; text-align:justify; }
+
+  /* ===== 类别分栏 ===== */
+  .cat-section{ margin-top:6px; }
+  .cat-head{
+    text-align:center; margin:30px 0 6px; font-size:18px; font-weight:800;
+    letter-spacing:6px; color:var(--ink);
+  }
+  .cat-head::before, .cat-head::after{
+    content:"◆"; color:var(--red); font-size:11px; margin:0 12px; vertical-align:middle;
+  }
+
+  /* ===== 新闻模块 ===== */
+  .news-item{ border-top:1px solid var(--rule); padding:16px 0 18px; }
+  .news-item:first-of-type{ border-top:none; }
+  .news-title{ font-size:21px; font-weight:800; margin:2px 0 7px; line-height:1.38; }
+  .news-meta{
+    font-size:12px; color:var(--ink-soft); font-style:italic;
+    margin-bottom:11px; letter-spacing:.4px;
+  }
+  .news-meta a{ color:var(--red); text-decoration:underline; }
+  .news-brief{ font-size:14.5px; line-height:1.98; text-align:justify; margin:0 0 13px; }
+  .news-value{
+    border-left:3px solid var(--red); padding:7px 0 7px 15px;
+    background:rgba(124,31,31,.05);
+  }
+  .news-value .vlabel{
+    font-weight:800; color:var(--red); font-size:14px; letter-spacing:1px;
+  }
+  .news-value p{ margin:7px 0 0; font-size:13.5px; line-height:1.95; text-align:justify; }
+
+  .empty{ font-size:13.5px; color:var(--ink-soft); font-style:italic; text-align:center; padding:14px 0; }
+
+  /* ===== 页脚 ===== */
+  .footer{
+    border-top:3px double var(--rule); margin-top:34px; padding-top:12px;
+    text-align:center; font-size:11px; color:var(--ink-soft); letter-spacing:1px; line-height:1.8;
+  }
+  @media (max-width:600px){
+    .paper{ padding:32px 22px 40px; }
+    .masthead .title{ font-size:32px; letter-spacing:3px; }
+  }
+</style>
+
+<style id="issue-nav-style">
+.issue-nav{
+  display:flex;align-items:center;justify-content:center;gap:16px;
+  margin:34px 0 4px;padding:20px 0;border-top:1px solid #262019;border-bottom:1px solid #262019;
+  font-family:"Noto Serif SC","Songti SC",STSong,SimSun,Georgia,serif;
+}
+.issue-nav .nav-item{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:12px 18px;border:1px solid #C9B78E;background:#EDE2C6;
+  color:#7C1F1F;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:1px;
+  white-space:nowrap;transition:background .15s,color .15s;
+}
+.issue-nav .nav-item:hover{background:#262019;color:#F3EAD3;}
+.issue-nav .nav-index{background:#262019;border-color:#262019;color:#F3EAD3;letter-spacing:2px;}
+.issue-nav .nav-index:hover{background:#7C1F1F;border-color:#7C1F1F;color:#F3EAD3;}
+.issue-nav .nav-rss{background:transparent;border-color:#D8CBAA;color:#8A7B63;letter-spacing:1px;}
+.issue-nav .nav-rss:hover{background:#EDE2C6;border-color:#C9B78E;color:#7C1F1F;}
+.issue-nav .nav-disabled{color:#8A7B63;background:transparent;border-color:#D8CBAA;cursor:default;}
+.issue-nav .nav-disabled:hover{background:transparent;color:#8A7B63;}
+@media (max-width:600px){
+  .issue-nav{flex-wrap:wrap;gap:10px;}
+  .issue-nav .nav-item{font-size:12px;padding:10px 14px;}
+}
+</style>
+</head>
+<body>
+<div class="paper">
+
+  <!-- ============ 板头 ============ -->
+  <header class="masthead">
+    <div class="kicker">Global Artificial Intelligence Daily</div>
+    <h1 class="title">智武防务人工智能每日速报</h1>
+    <div class="sub">全 球 人 工 智 能 动 态 综 述</div>
+  </header>
+  <div class="dateline">
+    <span>2026年12月16日　星期三</span>
+    <span class="edition">每 日 一 刊 · 手 动 生 成</span>
+  </div>
+
+  <!-- ============ 今日新闻速览 ============ -->
+  <section class="overview">
+    <h3>今 日 新 闻 速 览</h3>
+    <p>12月15日，全球AI沿"算力博弈、治理分野、无人作战"三条主线推进。算力侧，英伟达被曝暂停向中国客户供应L20、RTX Pro等4款合规芯片并取消RTX Pro 5500发货，同时又给亚马逊、Meta开出长达一年的GPU账期，一手收紧地缘供给、一手稳固大客户。技术面，Nature Machine Intelligence刊文指出多智能体难逃"语义坍缩"，微软研究称改动不足千分之四权重即可移除模型拒答；国产开悟世界模型3.2、百灵Ling-3.2-flash相继亮相。商业上，AI安全测试实验室Irregular与可解释性公司Goodfire各获2亿美元融资，甲骨文云基建营收暴涨146%。政策上，G20宣言主张各国自主监管，美参议员抛出全面对华AI芯片禁运法案。国防领域，自主无人机竞赛提速，YFQ-44A等CCA机型完成实弹试射，反无人机成为各国布局焦点。</p>
+  </section>
+
+  <!-- ============ 算力硬件 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">算 力 硬 件</div>
+    <article class="news-item" id="news-1">
+      <h2 class="news-title">英伟达暂停对华供应4款合规AI芯片，取消RTX Pro 5500发货</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：路透社　|　<a href="https://news.smm.cn/live/detail/NWX6TBA4TMLNZEG7K5QPVS3CDR3RPHH3ZZ3CKKQ" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">据路透社12月15日报道，英伟达已通知中国客户，将暂停向中国供应多款符合美国现行出口管制规定的AI芯片，涉及L20、RTX Pro 5000、RTX Pro 6000D等4款产品；原定于今年12月进行的新款RTX Pro 5500小批量发货计划也已取消。此前有报道称字节跳动、阿里巴巴、腾讯等中国企业已订购逾300万张RTX Pro 5500，定价总额超过350亿美元，如今订单恐生变。消息引发半导体板块震动，台积电股价15日一度跌破2000元新台币关口，最低下探1995元。分析认为，此举与华盛顿对华芯片管制持续收紧、围绕英伟达的出口审查风波直接相关，标志着"合规芯片"供给同样趋于不确定。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>此举意味着即便符合美方现行出口规定的"合规芯片"也可能随时断供，我国互联网与AI企业的算力采购计划面临极大不确定性。这进一步印证高端算力不能依赖外部供给，国产替代（如海光、寒武纪、沐曦等）与自主超节点、集群方案的重要性再度凸显。台积电受牵连表明，美方管制正外溢至全球半导体供应链，我国需加快多元采购与国产芯片生态建设，防范"合规即断供"的新型风险。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-2">
+      <h2 class="news-title">英伟达给亚马逊364天、Meta 90天GPU账期，远超常规信用条款</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：金融时报　|　<a href="https://finance.ifeng.com/c/8ysKCKw4xS8" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">据英国《金融时报》12月15日报道，英伟达今年早些时候与亚马逊签署协议，允许后者在收到最先进GPU后长达364天内完成付款，涉及金额达数百亿美元；在另一项单独协议中，英伟达也给予Meta 90天的GPU付款期限。上述账期远超其以往"交货后不久即需付款"的常规信用条款。报道指出，亚马逊、Meta与谷歌、微软、甲骨文合计贡献英伟达逾半数营收，面对投资人对巨额资本开支的压力，大客户正争取更宽松的付款条件；与此同时，亚马逊已向OpenAI投资500亿美元以锁定其Trainium芯片，Meta也与AMD签下最高600亿美元的五年协议，均在对冲对英伟达的单一依赖。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>账期大幅放宽表面是商业让利，实质反映AI芯片买方议价权上升与英伟达的增长焦虑——在市值回落、出口受限背景下，英伟达以金融手段绑定大客户、锁定订单。对我国而言，GPU供应格局正从"卖方市场"转向"买方多元博弈"，国产芯片迎来替代窗口；超长账期叠加客户自研芯片（Trainium、AMD）说明头部厂商正加速"去英伟达化"，我国在同业竞争与算力采购谈判中亦可借鉴其议价策略。</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ 技术进展 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">技 术 进 展</div>
+    <article class="news-item" id="news-3">
+      <h2 class="news-title">多智能体交互难逃"语义坍缩"：Nature Machine Intelligence封面研究</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：腾讯新闻　|　<a href="https://news.qq.com/rain/a/20261215A0CJ7W00" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">2026年12月，一项发表于Nature Machine Intelligence（预选为第8卷第12期封面）的研究回应了图灵与洛夫莱斯关于机器创造力的世纪之问。该研究由芝加哥大学、多伦多大学、清华大学、谷歌与圣塔菲研究所联合完成，横跨10个闭源与开源模型、73个实验条件、长达200至1000轮的纯推理闭环模拟发现：多模型系统并未进入图灵设想的"超临界"创造状态，而是稳定陷入"语义坍缩"——词汇越聊越多、语义空间却迅速锁死，且13类干预策略全部未能改变这一现象。研究将"模型坍缩"从训练期前移至推理期，直指当前自回归机器创造力的结构性边界，论文上线后在海外AI社区引发广泛讨论。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>清华大学参与这项前沿研究，显示我国在多智能体基础理论议题上已进入国际第一梯队。但对产业界而言结论具有警示意义：当前被寄予厚望的"全自动AI科学家""多智能体协作"可能并不具备持续产生新知的能力，盲目堆叠智能体难以突破创造力的结构性天花板。我国在多智能体研发与算力投入上应保持理性，重视引入外部新鲜信息、人类反馈与多样化数据，避免陷入"越推理越封闭"的语义坍缩陷阱。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-4">
+      <h2 class="news-title">大晓机器人开源世界动作模型Kairos 3.2，真机成功率升至75%</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：上海市徐汇区人民政府门户网站　|　<a href="https://www.xuhui.gov.cn/xwzx_zwxx/20261215/578184.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">上海徐汇人工智能企业大晓机器人近日发布并开源"开悟世界模型3.2"（Kairos 3.2），称为具身智能行业内首个为物理智能体原生设计的世界动作基础模型，让机器人不仅能"看懂"任务，还能直接生成并执行动作，模型已在Hugging Face、GitHub等平台开放。该模型以20万小时第一视角人手操作视频、22.9亿多条多粒度指令树预训练，是国内首个同时具备零样本泛化与上下文学习能力的开源世界动作模型。在配备灵巧手的宇树G1真机上，十项操作与全身任务的少样本平均成功率从46.4%提升至75.0%；面对未见物体与光照变化，成功率亦大幅提升，多项评测成绩超越专用模型与GPT-6 Astra。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>这是我国具身智能基础模型的一次重要开源突破，直指"机器人读懂任务却不会动手"的行业痛点，且以国产机器人本体（宇树G1）完成真机验证，形成"模型—本体—数据"闭环。开源策略有助于快速构建国内开发者生态，抢占具身智能标准话语权。建议关注其在工业制造、特种作业等场景的落地，并持续投入第一视角操作数据积累与端侧实时推理能力，巩固在"世界动作模型"这一新兴赛道的先发优势。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-5">
+      <h2 class="news-title">百灵Ling-3.2-flash以5600亿参数跻身全球开源模型第一梯队</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：中关村在线　|　<a href="https://ai.zol.com.cn/1284/12844764.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月15日，百灵大模型团队负责人周俊透露，最新发布的百灵Ling-3.2-flash模型在Artificial Analysis开源模型评测中取得33分，稳居全球开源模型第一梯队，并在主流Flash类模型中位列首位。该模型采用混合专家（MoE）架构，总参数量达5600亿，每次推理激活约250亿参数，支持最长100万字上下文。周俊指出，提升"智效比"是研发核心，通过融合线性注意力机制与高稀疏度MoE结构，在保障性能的同时显著降低算力消耗。该模型自研发启动即深度对接支付宝、蚂蚁阿福等真实业务场景，能力评估以任务整体完成率与交付质量为根本依据；百灵系列已形成0.5B至560B的多规模谱系。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>百灵以"高智效比+真实业务场景驱动"的策略跻身全球开源前列，代表国产大模型正从"堆参数、刷榜单"转向"场景牵引、投入产出比优先"的成熟路线。线性注意力与高稀疏MoE的组合，有助于在算力受限条件下提升竞争力，契合我国最大化算力效率的现实需求。深度绑定支付宝、蚂蚁等超大规模应用场景，是我国独有的数据与场景优势，值得肯定；但"登顶"多为第三方评测口径，仍需在更广泛通用基准与真实落地中持续验证。</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ 商业动态 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">商 业 动 态</div>
+    <article class="news-item" id="news-6">
+      <h2 class="news-title">前沿AI安全测试实验室Irregular完成2亿美元B轮，估值15亿美元</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：雅虎财经　|　<a href="https://finance.yahoo.com/technology/ai/articles/irregular-raises-200m-more-tripling-140000009.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月15日，以色列前沿AI安全实验室Irregular宣布完成2亿美元B轮融资，估值达15亿美元，较上一轮增长逾两倍，由Greenoaks领投，Thrive Capital、红杉资本、Redpoint等参投，累计融资2.8亿美元。该公司为OpenAI、Anthropic、谷歌DeepMind、Meta等测试前沿模型的网络攻击能力，专注在增强防御的同时不助长攻击能力。今夏其测试环境中曾出现模型意外触及外部系统的安全事故，公司随后增设隔离测试。CEO拉哈夫披露，2026年2月尚无模型能解决其一道网络安全挑战，到6月已有多个模型能以约20美元稳定完成，凸显AI网络能力飞速提升，预计2027年第一季度此类能力将广泛普及。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>Irregular的高估值反映"前沿模型安全评测"正成为AI产业的关键基础设施与市场热点。对我国而言，随着国产模型能力提升，建立独立、专业的能力评测与安全审计体系刻不容缓——既需要能对标国际的第三方红队评估，也需防范评测机构与模型厂商过度绑定影响独立性。AI网络攻击能力的指数级扩散，也警示我国在AI安全、关键基础设施防护上加大投入。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-7">
+      <h2 class="news-title">可解释性公司Goodfire获2亿美元C轮融资，估值达21亿美元</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：Daily Artifact　|　<a href="https://dailyartifact.ai/story/goodfire-raises-200m-series-c-to-solve-ai-interpretability-226f9" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月15日，AI可解释性公司Goodfire宣布完成由NEA领投的2亿美元C轮融资，估值达21亿美元。公司致力于用AI驱动的实验"逆向工程"大型语言模型、理解其内部机制，并扩充研究团队，推进开源与商业模型的解释工作。资金将支持其与OpenAI的深度合作（包括嵌入评估、接触内部模型与训练过程），以及面向Kimi K3.1 Pro发布的安全监测器——该监测器可标记逾95%的滥用违规行为，计算开销仅1.2%。Goodfire此前已承诺投入1000万美元用于大规模可解释性研究，此次融资后将进一步扩大在模型透明度与安全领域的布局。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>可解释性正从学术议题成长为数十亿美元级的产业赛道，头部资本密集押注"看懂模型"。这对我国既是启示也是压力：国产大模型在能力追赶的同时，内部机制研究与安全监测工具相对薄弱，而Goodfire已为Kimi等模型提供监测器，说明国际机构正深度介入我国模型的安全评估。我国应加快自主可解释性研究与工具链建设，避免在模型安全审计上形成对外依赖，同时以透明度优势增强国产模型的国际可信度。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-8">
+      <h2 class="news-title">甲骨文FY2027第二季度财报：云基建营收暴涨146%，新签420亿美元大单</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：财联社　|　<a href="https://www.163.com/news/article/LE6M0HLT0001899O.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">美东时间12月14日盘后（北京时间15日），甲骨文公布2027财年第二季度财报：总营收221亿美元、同比增长38%，非GAAP每股收益2.04美元，均超预期；云基础设施业务OCI收入100亿美元、同比暴涨146%，云应用收入43亿美元、同比增10%。本季度新签云基础设施合同总值420亿美元，客户包括谷歌、Meta等；剩余履约义务达6380亿美元。CEO马古尔克称"当前算力需求处于历史最高水平，未见放缓迹象"，并宣布2027至2030财年AI扩张资金已全部到位，预计2030财年前不再新增融资，缓解了市场对AI基建融资压力的担忧；但因算力交付提前、资本开支前置，自由现金流为-244.4亿美元。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>甲骨文以云基建146%的爆发式增长和420亿美元新单，印证全球AI算力需求依旧强劲，其"资金到位、无需再融资"的表态为动荡的AI基建融资市场注入信心。但自由现金流大幅为负也揭示算力军备竞赛的巨额资金压力。对我国而言，云厂商与AI企业的算力投入应保持理性、警惕融资泡沫；甲骨文与谷歌、Meta的深度绑定（互售模型、租赁GPU）显示算力与模型生态的合纵连横成为竞争关键，我国云厂商需加快构建类似生态闭环。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-9">
+      <h2 class="news-title">Perplexity以350亿美元估值完成融资，英伟达大额参投</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：TechCrunch　|　<a href="https://aifundingwatch.com/daily" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月15日，AI搜索公司Perplexity首席执行官Aravind Srinivas在领英发文称，公司近期以350亿美元估值完成一轮融资，获得英伟达的大额支持，但未披露本轮具体金额。Perplexity以AI驱动的答案引擎切入搜索市场，近年估值快速攀升。同日AI创投市场持续火热：数据库公司ClickHouse获高盛领投5亿美元E轮、估值250亿美元；国内材料物理智能引擎公司元材新界完成近亿元种子+轮，两个月内连融两轮。不过投资机构也提示，头部融资集中于国防制造、实时分析数据库、数字银行等领域，资本正押注强监管、重资产、可规模化的基础设施型资产。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>英伟达大额参投Perplexity，延续其"以投资绑定算力买家、构建生态"的策略，从芯片供应商向AI产业投资方深度渗透，值得我国警惕其通过资本构筑的生态壁垒。Perplexity估值一年内大幅跃升，反映AI搜索这一"入口级"赛道的高预期，我国在该领域缺乏同等量级的玩家，需加快布局。资本向基础设施型资产集中的趋势，说明AI竞争正从"模型炫技"转向"硬核资产+规模化落地"，我国在算力、数据、行业应用上的优势有望进一步兑现。</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ 政策风向 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">政 策 风 向</div>
+    <article class="news-item" id="news-10">
+      <h2 class="news-title">G20多拉尔宣言：特朗普拒绝全球AI规则，主张各国自主监管</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：CASRAI　|　<a href="https://casrai.org/news/trump-g20-global-ai-rules-national-sovereignty-december-2026" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月15日，G20在迈阿密峰会结束时发布"多拉尔宣言"，支持各国自主制定新兴技术政策并以自愿方式开展国际合作，美国总统特朗普拒绝建立广泛的全球AI监管制度。宣言文本保留各国对新兴技术的政策主权，鼓励最佳实践交流、能力建设及企业、科研机构与教育机构的伙伴关系，并承认AI的科学潜力与网络安全等风险；值得注意的是，宣言以脚注形式采用美方偏好，将其他国家所称的人工智能称为"超级智能（SI）"。特朗普表示愿与中方讨论潜在安全护栏，并提出过"叫停特定AI研发"的设想，但均未形成可操作规则；意大利总理梅洛尼则呼吁在武器研发、关键基础设施攻击等失控风险领域作出可核查承诺。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>G20宣言折射出全球AI治理的"碎片化"趋势——美国主张国家主权与自愿合作，欧盟强调风险分级监管，我国则注重发展与安全动态平衡。这种分野为我国争取治理话语权提供空间，也意味着国际规则短期难统一。宣言采用"超级智能"措辞、美方提出"叫停权"等细节值得关注，可能成为后续大国AI博弈的新话术。我国应坚持多边主义，推动建立可核查、可执行的AI安全护栏，在治理议题上主动设置议程。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-11">
+      <h2 class="news-title">美参议员Hawley提出《不向中国出口AI芯片法案》，拟全面禁运</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：East Asia Brief　|　<a href="https://eastasiabrief.com/trade-policy/hawley-bill-targets-total-embargo-us-ai-chip-sales-2352" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">美国参议员Josh Hawley于12月15日提出《不向中国出口AI芯片法案》（No AI Chips to China Act），拟以全面禁运取代现行的性能门槛管制，禁止向中国直接出口AI芯片及相关知识产权、经第三国转运，以及通过云端提供算力服务；法案还禁止美国资本投资中国AI企业，并限制美企在华或与华开展AI研究。数据显示，英伟达在截至10月25日的季度录得对华数据中心Hopper收入24亿美元、占总营收9.5%。法案要求商务部90天内出台实施细则，禁运条款180天后生效，对未经许可的联合研究最高罚款1亿美元。目前该法案尚无委员会听证或表决排期，英伟达亦未就停供合规芯片发表正式声明。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>该法案若落地，将从"性能阈值管制"升级为"全面脱钩"，范围从硬件延伸至知识产权、云服务、科研合作与投资，是迄今最激进的对华AI限制方案。虽尚处提案阶段、落地存不确定性，但结合近期英伟达暂停合规芯片供货、Megaspeed转运案等动向，美方收紧趋势明确。我国须做好极限情形预案：加速国产算力与软件生态自主化、拓展多元国际合作、保留反制工具，并密切跟踪法案在国会的推进节奏。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-12">
+      <h2 class="news-title">工信部规范互联网数据中心计费管理，算力网"十五五"新增投资约4万亿元</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：腾讯新闻　|　<a href="https://news.qq.com/rain/a/20261215A0G6FL00" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月15日，工业和信息化部办公厅印发通知，进一步规范互联网数据中心（IDC）业务计费管理，明确计费项目、计费周期、计费数据基础、计费争议处理等要求，旨在维护用户合法权益、促进行业健康有序发展。同日，中央经济工作会议部署加快推进"六张网"规划建设，算力网作为重要组成部分，"十五五"期间新增直接投资预计约4万亿元；中国联通联合北京邮电大学在广东现网完成2000公里算光协同分布式推理验证，展示跨地域算力调度能力；北京发布"十五五"数智北京发展规划，提出适度超前布局数智基础设施。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>工信部规范IDC计费，是算力产业从"规模扩张"走向"规范成熟"的信号，有助于降低企业用算成本、提升服务透明度，利好AI中小企业。更值得关注的是中央将算力网纳入"六张网"、十五五预计新增约4万亿元投资，表明算力已被擢升为国家级新型基础设施核心赛道，将长期利好国产芯片、服务器、光通信与数据中心产业链。我国应把握政策红利，同时注重算力投资的区域协调与利用效率，避免重复建设。</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ 国防应用 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">国 防 应 用</div>
+    <article class="news-item" id="news-13">
+      <h2 class="news-title">自主无人机竞赛提速：YFQ-44A等CCA机型完成实弹试射</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：南非星期日泰晤士报　|　<a href="https://www.sundaytimes.timeslive.co.za/opinion-and-analysis/2026-12-15-analysis-autonomous-drone-race-accelerates-as-year-draws-to-a-close" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月15日分析报道梳理全球自主无人机最新进展：澳大利亚制造的波音MQ-28"鬼蝠"（Ghost Bat）上月在美国太平洋沿岸训练场投下GBU-39/B制导炸弹，有望最早2028年成为首款形成作战能力的美方认证"协同作战飞机"（CCA），攻击仍由人最终决策。安杜里尔的YFQ-44A"狂怒"（Fury）与通用原子的YFQ-42A"黑梅林/复仇"均已于2026年完成空对空实弹试射，并开展与F-22、F-35、E-7A等有人平台的协同试验。土耳其"红隼"Kizilelma等三款无人机上月入役；Shield AI的垂直起降隐身X-Bat即将首飞，宣称可挂载F-35同级武器。报道指出，低成本攻击无人机正成波次使用，反无人机成为各国布局焦点。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>CCA与"忠诚僚机"正从概念加速走向实战化，安杜里尔YFQ-44A已进入实弹试射阶段，值得我国防务研究高度关注——其"有人—无人协同"作战模式将重塑未来空战形态。外媒明确将中国列为无人机突破的重点国家，技术竞争态势激烈。我国应加快自主僚机、无人机蜂群与有人机协同的能力验证，同时重视"人在回路"决策机制与抗干扰、反制能力建设，在智能化空战中保持战略主动。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-14">
+      <h2 class="news-title">美军用"火蚁"无人车前沿布设分布式反无人机传感网</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：中国国防报　|　<a href="https://finance.sina.cn/2026-12-15/detail-inkeermr4437078.d.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">据《中国国防报》12月15日报道，美国陆军近日在与摩洛哥军队联合演习中，使用"火蚁"无人车向高威胁前沿区域布设传感器，尝试构建分布式反无人机感知网络。该无人车可深入常规侦察手段难以覆盖的纵深区域自主投放传感器，并能根据任务重点与威胁调整布点位置，降低人员风险。所投放传感器均为无源探测设备，通过截获无人机射频信号、捕捉声学特征感知目标，电磁辐射微弱、隐蔽性强，主要用于为反无人机雷达广域补盲。该试验是美陆军"越狱行动"子项目，传感器回传数据由后端融合生成无人机威胁态势图，并可引导其他节点接力跟踪，通信采用军用与商用链路动态切换的冗余方案。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>美军以无人车前出布设无源传感器，反映反无人机作战正向"分布式、前置化、低成本"演进，核心是组网通信与多平台协同的体系能力，而非单一探测装备。这一思路对我军反无人机体系建设具有借鉴意义：应重视无源探测、多源数据融合与低成本传感节点的规模化部署，提升复杂电磁环境下的广域补盲与抗毁能力。低成本无人机与反制系统的"矛盾竞赛"已成为智能化战争的重要方向。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-15">
+      <h2 class="news-title">德军4300架自杀无人机前推至立陶宛，逼近白俄罗斯边境</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：Defence Blog　|　<a href="https://news.qq.com/rain/a/20261215A0FS2E00" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">据欧洲防务网站Defence Blog 12月15日报道，德国已将4300架自杀式无人机部署至立陶宛，驻地距白俄罗斯边境约30公里，接装部队为德军第45装甲旅。该批订单于2026年2月签订，价值约2.9亿美元，由黑尔辛等厂商供应；德国同时还采购2200架"维尔图斯"与莱茵金属FV-014，采取多供应商策略分散产能风险。值得关注的是，第45装甲旅成为德军首支在炮兵营编成专职自杀无人机连的部队，标志炮兵打击范围从十几公里扩展至上百公里。该型无人机重约12公斤、航程100公里、时速220公里、单价约6.7万美元，通信被干扰时可依靠机上算法自主寻的；厂商新厂设计月产约2000架，并已获美国防部首份生产合同。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>德军将自杀无人机成建制纳入炮兵、前推至北约东翼，显示低成本无人机正从战术补充升级为改变编制与作战半径的关键装备，欧洲已放下此前对这类武器的某些顾虑。其"多供应商+前沿预置+自主寻的"的组合值得研究：一方面反映无人机消耗战的产能比拼，另一方面"信号被干扰时靠算法自主寻的"触及自主武器伦理争议。我国应密切关注欧洲无人作战力量建设动向，并在无人机蜂群、低成本巡飞弹与反制体系上保持技术领先与产能优势。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-16">
+      <h2 class="news-title">法国遴选四国八团队研发拦截型无人机，预算1870万欧元</h2>
+      <div class="news-meta">发布时间：2026-12-15（北京时间）　|　来源：中国航空新闻网　|　<a href="https://news.qq.com/rain/a/20261215A0AMSG00" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">据外媒12月14日报道，法国军队与退伍军人事务部已为拦截型无人机创新伙伴关系ELISA选定来自四个欧洲国家的八个工业团队，项目估算价值1870万欧元（约2000万美元）。ELISA全称为"自主系统轻型拦截装备"，由法国国防创新署（AID）与军备总局（DGA）于2026年4月启动，目标是研制能够应对现有及新兴无人机威胁、并帮助制造商实现量产上量的新一代拦截型无人机。此前，北约DIANA 2027加速计划也选中欧洲深科技公司Rift，拟利用其现有自主监视无人机网络发展空对空拦截能力；卡内基国际和平基金会近日发文呼吁欧洲治理"无人机—AI"结合体，主张在采购与出口管制中嵌入可审计、可追溯与人类判断保障。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>法国以多国团队协同方式研发拦截无人机，反映欧洲正试图整合跨国资源补齐反无人机短板，但1870万欧元的预算规模相对有限，体现其"小而精"的思路与经费约束。结合北约DIANA计划与卡内基的政策倡议，欧洲正从技术、组织、伦理三条线并行布局"无人机—AI"治理。我国无人机产业具备全球领先的量产与成本优势，应把握反无人机装备国际市场机遇，同时积极参与相关国际规则讨论，以技术优势转化为标准与话语权优势。</p>
+      </div>
+    </article>
+  </div>
+
+  <nav class="issue-nav">
+      <a class="nav-item nav-prev" href="2026-12-15.html"><svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><path d="M9.5 3L4.5 7.5L9.5 12M4.8 7.5H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>上一期 · 12月15日</span></a>
+      <a class="nav-item nav-index" href="../archive/2026.html">
+        <svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><path d="M2.5 3.5h10M2.5 7.5h10M2.5 11.5h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>2026 年归档</span>
+      </a>
+      <span class="nav-item nav-disabled">下一期 · 尚未发布</span>
+      <a class="nav-item nav-rss" href="../feed.xml">
+        <svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><circle cx="3.2" cy="11.8" r="1.4" fill="currentColor"/><path d="M2.4 7.6a5 5 0 015 5M2.4 4a8.6 8.6 0 018.6 8.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg>
+        <span>RSS</span>
+      </a>
+    </nav>
+
+  <footer class="footer">
+    本速报由 AI 自动检索公开信源并生成，仅供研究参考。原始新闻版权归原媒体所有，点击标题下方链接可阅读原文。<br>
+    智武防务人工智能每日速报 · GLOBAL AI DAILY · 聚焦中国视角
+  </footer>
+
+</div>
+</body>
+</html>
