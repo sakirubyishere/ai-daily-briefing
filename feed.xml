@@ -5,8 +5,16 @@
     <link>https://sakirubyishere.github.io/ai-daily-briefing/</link>
     <description>全球人工智能每日动态综述，五大分类，聚焦中国视角</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://sakirubyishere.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GPT-6.3满分通关ARC-AGI-3，谷歌AI模型48小时挖出百余零日漏洞</title>
+      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-18.html</link>
+      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-18.html</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0800</pubDate>
+      <description>本期共 16 条。算力硬件 3；技术进展 3；商业动态 3；政策风向 4；国防应用 3</description>
+      <category>2026年12月18日</category>
+    </item>
     <item>
       <title>英伟达股价49个交易日腰斩，市值蒸发2.9万亿美元</title>
       <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-17.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 09 Nov 2026 08:00:00 +0800</pubDate>
       <description>本期共 16 条。算力硬件 4；技术进展 3；商业动态 3；政策风向 3；国防应用 3</description>
       <category>2026年11月9日</category>
-    </item>
-    <item>
-      <title>甲骨文取消向腾讯出租至多 10 万张 AI 芯片的 70 亿美元合同</title>
-      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-11-06.html</link>
-      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-11-06.html</guid>
-      <pubDate>Fri, 06 Nov 2026 08:00:00 +0800</pubDate>
-      <description>本期共 16 条。算力硬件 3；技术进展 3；商业动态 4；政策风向 3；国防应用 3</description>
-      <category>2026年11月6日</category>
     </item>
   </channel>
 </rss>
