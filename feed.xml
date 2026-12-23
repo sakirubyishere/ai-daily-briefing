@@ -5,8 +5,16 @@
     <link>https://sakirubyishere.github.io/ai-daily-briefing/</link>
     <description>全球人工智能每日动态综述，五大分类，聚焦中国视角</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://sakirubyishere.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>路透：英特尔获中国逾200万颗AI芯片采购承诺，潜在金额达160亿至220亿美元</title>
+      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-23.html</link>
+      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-23.html</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0800</pubDate>
+      <description>本期共 17 条。算力硬件 3；技术进展 4；商业动态 3；政策风向 3；国防应用 4</description>
+      <category>2026年12月23日</category>
+    </item>
     <item>
       <title>OpenAI推出GPT-Ada：从零手写RISC-V CPU，算力账单砍至2800万</title>
       <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-22.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Thu, 12 Nov 2026 08:00:00 +0800</pubDate>
       <description>本期共 14 条。算力硬件 3；技术进展 3；商业动态 3；政策风向 2；国防应用 3</description>
       <category>2026年11月12日</category>
-    </item>
-    <item>
-      <title>日本拟修安保文件：日美携手提升拒止能力，国策层面广泛应用AI与无人机</title>
-      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-11-11.html</link>
-      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-11-11.html</guid>
-      <pubDate>Wed, 11 Nov 2026 08:00:00 +0800</pubDate>
-      <description>本期共 16 条。算力硬件 2；技术进展 4；商业动态 3；政策风向 3；国防应用 4</description>
-      <category>2026年11月11日</category>
     </item>
   </channel>
 </rss>
