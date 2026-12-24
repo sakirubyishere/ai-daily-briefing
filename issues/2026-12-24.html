@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="headline" content="SpaceX预计明年将采购约2500亿美元英伟达芯片，约占英伟达预计销售额三分之一">
+<meta name="idx-title" content="SpaceX千亿采购英伟达；中国生成式AI用户破7亿">
+<title>智武防务人工智能每日速报 — 2026年12月24日</title>
+<style>
+  :root{
+    --paper:#f3ead3;
+    --paper-edge:#e2d4b0;
+    --ink:#262019;
+    --ink-soft:#564b3c;
+    --red:#7c1f1f;
+    --rule:#262019;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:#cdbf9e;
+    background-image:radial-gradient(circle at 50% 0%, #d8caa6 0%, #c2b389 100%);
+    font-family:"Noto Serif SC","Songti SC",STSong,SimSun,Georgia,"Times New Roman",serif;
+    color:var(--ink);
+    padding:40px 14px 64px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .paper{
+    max-width:860px; margin:0 auto;
+    background:var(--paper);
+    background-image:
+      repeating-linear-gradient(0deg, rgba(120,90,40,.018) 0 2px, transparent 2px 4px);
+    padding:50px 54px 60px;
+    box-shadow:0 14px 48px rgba(40,25,10,.45);
+    border:1px solid var(--paper-edge);
+    position:relative;
+  }
+  .paper::after{
+    content:""; position:absolute; inset:0; pointer-events:none;
+    box-shadow:inset 0 0 60px rgba(90,60,20,.18);
+  }
+
+  /* ===== 板头 ===== */
+  .masthead{ text-align:center; border-bottom:3px double var(--rule); padding-bottom:14px; }
+  .masthead .kicker{
+    font-size:12px; letter-spacing:8px; color:var(--ink-soft);
+    text-transform:uppercase; margin-bottom:10px;
+  }
+  .masthead .title{
+    font-size:44px; font-weight:900; letter-spacing:7px; margin:0;
+    line-height:1.12; color:var(--ink);
+    text-shadow:0 1px 0 rgba(255,255,255,.25);
+  }
+  .masthead .sub{
+    font-size:13px; letter-spacing:5px; color:var(--ink-soft);
+    margin-top:8px;
+  }
+  .dateline{
+    display:flex; justify-content:space-between; align-items:center;
+    font-size:12.5px; letter-spacing:2px; color:var(--ink-soft);
+    border-bottom:1px solid var(--rule); padding:7px 2px; margin-top:10px;
+  }
+  .dateline .edition{ color:var(--red); font-weight:700; letter-spacing:3px; }
+
+  /* ===== 今日新闻速览 ===== */
+  .overview{
+    border:1.5px solid var(--rule); padding:16px 20px; margin:22px 0 8px;
+    background:rgba(124,31,31,.045);
+  }
+  .overview h3{
+    margin:0 0 10px; font-size:16px; letter-spacing:6px; text-align:center;
+    color:var(--red);
+  }
+  .overview p{ margin:0; font-size:14.5px; line-height:1.95; text-align:justify; }
+
+  /* ===== 类别分栏 ===== */
+  .cat-section{ margin-top:6px; }
+  .cat-head{
+    text-align:center; margin:30px 0 6px; font-size:18px; font-weight:800;
+    letter-spacing:6px; color:var(--ink);
+  }
+  .cat-head::before, .cat-head::after{
+    content:"◆"; color:var(--red); font-size:11px; margin:0 12px; vertical-align:middle;
+  }
+
+  /* ===== 新闻模块 ===== */
+  .news-item{ border-top:1px solid var(--rule); padding:16px 0 18px; }
+  .news-item:first-of-type{ border-top:none; }
+  .news-title{ font-size:21px; font-weight:800; margin:2px 0 7px; line-height:1.38; }
+  .news-meta{
+    font-size:12px; color:var(--ink-soft); font-style:italic;
+    margin-bottom:11px; letter-spacing:.4px;
+  }
+  .news-meta a{ color:var(--red); text-decoration:underline; }
+  .news-brief{ font-size:14.5px; line-height:1.98; text-align:justify; margin:0 0 13px; }
+  .news-value{
+    border-left:3px solid var(--red); padding:7px 0 7px 15px;
+    background:rgba(124,31,31,.05);
+  }
+  .news-value .vlabel{
+    font-weight:800; color:var(--red); font-size:14px; letter-spacing:1px;
+  }
+  .news-value p{ margin:7px 0 0; font-size:13.5px; line-height:1.95; text-align:justify; }
+
+  .empty{ font-size:13.5px; color:var(--ink-soft); font-style:italic; text-align:center; padding:14px 0; }
+
+  /* ===== 页脚 ===== */
+  .footer{
+    border-top:3px double var(--rule); margin-top:34px; padding-top:12px;
+    text-align:center; font-size:11px; color:var(--ink-soft); letter-spacing:1px; line-height:1.8;
+  }
+  @media (max-width:600px){
+    .paper{ padding:32px 22px 40px; }
+    .masthead .title{ font-size:32px; letter-spacing:3px; }
+  }
+</style>
+
+<style id="issue-nav-style">
+.issue-nav{
+  display:flex;align-items:center;justify-content:center;gap:16px;
+  margin:34px 0 4px;padding:20px 0;border-top:1px solid #262019;border-bottom:1px solid #262019;
+  font-family:"Noto Serif SC","Songti SC",STSong,SimSun,Georgia,serif;
+}
+.issue-nav .nav-item{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:12px 18px;border:1px solid #C9B78E;background:#EDE2C6;
+  color:#7C1F1F;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:1px;
+  white-space:nowrap;transition:background .15s,color .15s;
+}
+.issue-nav .nav-item:hover{background:#262019;color:#F3EAD3;}
+.issue-nav .nav-index{background:#262019;border-color:#262019;color:#F3EAD3;letter-spacing:2px;}
+.issue-nav .nav-index:hover{background:#7C1F1F;border-color:#7C1F1F;color:#F3EAD3;}
+.issue-nav .nav-rss{background:transparent;border-color:#D8CBAA;color:#8A7B63;letter-spacing:1px;}
+.issue-nav .nav-rss:hover{background:#EDE2C6;border-color:#C9B78E;color:#7C1F1F;}
+.issue-nav .nav-disabled{color:#8A7B63;background:transparent;border-color:#D8CBAA;cursor:default;}
+.issue-nav .nav-disabled:hover{background:transparent;color:#8A7B63;}
+@media (max-width:600px){
+  .issue-nav{flex-wrap:wrap;gap:10px;}
+  .issue-nav .nav-item{font-size:12px;padding:10px 14px;}
+}
+</style>
+</head>
+<body>
+<div class="paper">
+
+  <!-- ============ 板头 ============ -->
+  <header class="masthead">
+    <div class="kicker">Global Artificial Intelligence Daily</div>
+    <h1 class="title">智武防务人工智能每日速报</h1>
+    <div class="sub">全 球 人 工 智 能 动 态 综 述</div>
+  </header>
+  <div class="dateline">
+    <span>2026年12月24日　星期四</span>
+    <span class="edition">每 日 一 刊 · 手 动 生 成</span>
+  </div>
+
+  <!-- ============ 今日新闻速览 ============ -->
+  <section class="overview">
+    <h3>今 日 新 闻 速 览</h3>
+    <p>12月23日，全球AI围绕算力锁定与制度落地展开。算力侧，SpaceX被曝明年将采购约2500亿美元英伟达芯片、占其预计销售额三分之一，英伟达全年投资至少700亿美元获称“AI央行”，GPT-Ada改写底层软件使AMD单位成本吞吐提升约七成；国内则推进硅光互连与国产GPU收敛讨论。技术侧，江行智能以4B开源模型登顶NeurIPS 2026物理推理赛，OpenAI披露三个月至少41次模型输出暂停，Mistral以开放权重主攻科学发现，AI IDE零点击漏洞敲响供应链警钟。政策侧，CNNIC称我国生成式AI用户达7.11亿、普及率50.6%，发改委与数据局部署数据赋能服务业行动，广州立法锚定2030年70万至100万P智算目标，黄仁勋再呼吁放开芯片出口。国防侧，美军年度盘点与自主作战司令部组建难题并行，韩国启动军民协同研发机制。整体呈现算力战略资源化、模型性价比化、治理工程化、作战体系化之势。</p>
+  </section>
+
+  <!-- ============ 算力硬件 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">算 力 硬 件</div>
+    <article class="news-item" id="news-1">
+      <h2 class="news-title">SpaceX预计明年将采购约2500亿美元英伟达芯片，约占英伟达预计销售额三分之一</h2>
+      <div class="news-meta">发布时间：2026-12-23 18:13（北京时间）　|　来源：新浪科技　|　<a href="http://news.sina.com.cn/zx/2026-12-23/doc-inkfcpns1499847.shtml" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月23日，据报道，SpaceX已成为英伟达最大客户，预计明年将采购约2500亿美元英伟达芯片，约占英伟达预计7000亿美元销售额的三分之一。英伟达向SpaceX提供芯片折扣，并在部分情况下优先安排供货和维修。报道指出，SpaceX的人工智能数据中心使用约200万颗英伟达先进芯片，其AI业务已成为公司最大收入来源。与此同时，马斯克正推动特斯拉与SpaceX建设自有芯片工厂Terafab，以寻求降低对英伟达的依赖；此前xAI曾尝试采购AMD等厂商芯片，但因软件适配难度较高未能取得进展。上述采购规模目前尚未见相关公司正式公告确认。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>单一客户占芯片龙头约三分之一预计销售额，说明全球AI算力需求正高度集中于少数超大规模主体，“折扣+优先供货”进一步强化了供需锁定。对我国有三重启示：一是SpaceX把AI数据中心与航天业务深度绑定，其星链/星盾与在轨算力的军民两用潜力需持续跟踪；二是自建Terafab印证头部玩家“去英伟达化”是中长期趋势，我国以自研芯片、超节点与软件栈构建自主闭环的方向正确；三是此类巨额订单同时强化英伟达议价权与美方出口管制筹码，国产算力必须以真实集群利用率和生态成熟度承接溢出需求，不能把供应安全寄托于外部折扣与优先配额。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-2">
+      <h2 class="news-title">GPT-Ada改写AMD底层软件，单位成本吞吐提升约七成并反超英伟达</h2>
+      <div class="news-meta">发布时间：2026-12-23（北京时间）　|　来源：网易智能 / 新浪财经　|　<a href="http://finance.sina.com.cn/stock/t/2026-12-23/doc-inkfciem6679731.shtml" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月23日消息，OpenAI公布前沿模型GPT-Ada的一项芯片软件优化测试：两套设备均运行月之暗面Kimi K3.1 Pro，硬件不作更换，仅由AI改写底层软件，比较同等预算下的处理能力。按OpenAI公布的数据估算，在回复速度相同的条件下，AMD平台换用GPT-Ada生成的代码后，每花1美元可处理的内容比原来多约七成，从而超过仍在使用原有软件栈的英伟达平台。半导体研究机构SemiAnalysis亦围绕GPT-Ada在芯片设计、内核优化上的能力开展测试，认为AI自动生成并调优底层内核正触及CUDA长期构筑的软件护城河。相关结论出自厂商与第三方测试口径，生产环境表现仍待独立验证。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>AI开始反向优化算力底座的软件层，竞争焦点从“谁有最强GPU”转向“谁能用AI把异构硬件榨出更高性价比”。对我国而言：一是CUDA护城河若被AI内核生成削弱，国产GPU在算子适配、框架迁移上的追赶成本有望明显下降，应尽快把“AI for Kernel”纳入国产芯片软件栈工具链；二是测试负载选用中国模型Kimi K3.1 Pro，说明国产模型已成为国际算力评测的重要基准，可借机扩大生态影响力；三是这类结论多来自厂商自测，需建立自主、可复现的异构性价比评测标准，避免被“七成提升”式宣传牵引采购与投资决策。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-3">
+      <h2 class="news-title">象帝先张珩：芯片并非暴利生意，国产GPU终将收敛至两三家</h2>
+      <div class="news-meta">发布时间：2026-12-23（北京时间）　|　来源：界面新闻 / 新浪财经　|　<a href="http://finance.sina.com.cn/jjxw/2026-12-23/doc-inkfcppe0776979.shtml" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月23日，由界面新闻主办的2026第九届界面财经年会在上海举行，象帝先总经理张珩发表《从画世界，到看懂世界》主题演讲并接受专访。他表示，芯片并非暴利生意，国产GPU赛道终将收敛至两三家。过去一年，国产GPU进入密集资本化阶段，多家企业相继登陆A股与港股，算力芯片出货量不断提升，但外部挑战依旧严峻：美国商务部工业与安全局（BIS）近期进一步收紧对华出口管制，国内先进制程产能依然紧张。在行业普遍追逐AI大模型算力卡的热潮下，象帝先选择相对克制的路线，坚持从传统图形渲染芯片切入，目前产品已在国内各行业累计出货数十万台。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>在国产GPU密集上市与“万卡叙事”并行之时，来自一线厂商的“收敛论”提供了必要的冷静视角。对我国：一是算力芯片是长周期、重投入、低毛利的硬科技，资本热度与厂商数量已远超成熟市场承载量，行业整合与并购重组可能先于技术赶超到来，需防范重复造轮子与地方保护造成资源分散；二是从图形渲染等存量市场切入、先形成现金流再向AI算力延伸，是务实且可验证的商业化路径；三是在BIS管制与先进制程受限的双重约束下，应把有限资源集中到高速互连、软件栈与系统级交付能力上，以“少数几家做强”替代“多家做全”。</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ 技术进展 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">技 术 进 展</div>
+    <article class="news-item" id="news-4">
+      <h2 class="news-title">江行智能登顶NeurIPS 2026物理推理挑战赛开放权重赛道，4B模型平均MRA达0.866</h2>
+      <div class="news-meta">发布时间：2026-12-23（北京时间）　|　来源：品玩　|　<a href="https://www.pingwest.com/a/321058" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月23日报道，由斯坦福大学团队领衔发起的QuantiPhy Challenge（NeurIPS 2026）公布最终榜单，江行智能技术团队斩获Track B开放权重赛道冠军。该赛事聚焦具身智能与物理世界感知，要求模型在给定动态视频与参照基准后，逆向解算出物体空间尺寸、运动速度乃至瞬时加速度等带精确物理单位的数值，共设3,289道高难度物理测试题。江行智能以开源4B视觉语言模型为底座，采用纯LoRA参数微调、仅调整0.63%参数量，通过一轮高效蒸馏完成物理推理能力迁移，并配合强约束输出格式控制、多重防御性校验与独立二次复算，取得平均MRA 0.866（满分1.0）、四大物理场景均超0.85、0.0%无效答案率的成绩。赛道要求基于开源模型与公开工具链、成果可复现。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>中国团队以4B小模型、0.63%微调参数在国际顶级物理推理基准夺冠，是“参数效率+工程严谨性”路线的有力验证。对我国有三点意义：一是物理定量推理是具身智能、工业检测与自动驾驶落地的底层能力，开源轻量化方案有利于国产模型在端侧与边缘场景低成本部署，与国产芯片形成协同；二是“结果可验证、过程可复现”的开放权重赛道，恰是我国参与国际AI评测规则、争取话语权的切入点；三是仍须清醒看待竞赛成绩与开放物理环境真实任务之间的差距，应把强约束输出与多重校验等工程经验沉淀为自主评测标准，避免只比单项榜单分数。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-5">
+      <h2 class="news-title">OpenAI更新安全案例实践：所有推理研究须经Control Room审批，三个月记录至少41次输出暂停</h2>
+      <div class="news-meta">发布时间：2026-12-23（北京时间，美东12-22）　|　来源：OpenAI官方博客　|　<a href="https://openai.com/index/openai-safety-cases-update/" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">OpenAI发布安全案例（safety cases）方法更新，宣布目前所有涉及推理的研究任务在运行前都必须有获批安全案例覆盖，由中央系统Control Room自动强制执行，并可在全研究基础设施内停止模型输出；每个案例围绕检查点对齐度、工作负载边界隔离与运行中监控三个问题提供证据，接受内部安全咨询组与安全及安全委员会审查。2026年9月至11月，其在主力前沿强化学习与后训练运行中记录至少41次模型输出暂停，其中33次源于监控或其他控制失效、8次来自模型行为调查；最高严重度告警要求30分钟内自动暂停。此前因约1万个智能体协作完成纳维–斯托克斯成果，OpenAI曾暂停大规模智能体集群研究近六周，恢复后并发上限从64逐步放宽至2048，并同步公开未发布模型IM2的脱敏安全案例，呼吁行业共定标准与引入第三方评估。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>前沿实验室把“安全案例”从原则声明变成可执行、可停机的工程闸门，对我国前沿模型治理具有直接参照意义。一是Control Room式强制审批与30分钟自动熔断，可作为我国高风险训练与智能体集群实验的合规基建样本，与权限切分、人在回路要求相衔接；二是41次暂停中33次为监控与控制失效，说明“能监测自己是否在正确监测”本身即是难题，国产实验室应提前布局独立审计、不可篡改日志与红队靶场；三是OpenAI倡议第三方评估与共享标准，我国应加快自主安全评测体系建设，既避免以安全为名形成排他壁垒，也在国际规则博弈中掌握可核查的技术话语权。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-6">
+      <h2 class="news-title">Mistral设立Discovery科研团队，以开源小模型主攻科学发现并公布基准成绩</h2>
+      <div class="news-meta">发布时间：2026-12-23（北京时间，美东12-22）　|　来源：Mistral AI官方博客　|　<a href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">Mistral宣布成立Mistral Discovery研究团队与合作计划，以“科学主权”为口号推进面向科学发现的开放模型与工具，类比贝尔实验室模式集合领域科学家、AI研究人员与工程师。团队已有十余名科学家，与法国国家科研中心（CNRS）、法国国家信息与自动化研究所（INRIA）、欧洲核子研究中心（CERN）、ASML、三星等开展合作，方向涵盖量子材料物理感知Transformer、物理世界模拟与科学推理。文章披露，Mistral 5 Flash与Nano在CritPt、RiemannBench、BrokenArXiv及MathArena等研究级物理与数学基准上领跑开放权重模型；Nano可在一台学生笔记本上以不足3美元给出4个Erdős问题解法，Flash与Nano在2026年Putnam数学竞赛中各解出12题中的11题。团队承诺开放方法、数据集与思维轨迹，并与CNRS等共建开放数学数据集。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>把“AI for Science”与开放权重、低成本学术硬件绑定，是欧洲在闭源前沿模型之外争夺科研生态的关键落子。对我国：一是Mistral以“科学家用不起闭源模型”为切入点争取高校与研究所，国产模型应发挥性价比与开源优势，加快在物理、材料、化学等科学计算场景提供可复现工具链与开放数据集；二是物理感知模拟与科学推理可能成为新材料、药物与工业仿真的新底座，需推动国产算力、科学数据库与高校团队协同，避免科研AI工具链长期依赖海外生态；三是其基准成绩多为企业自测与沙盒环境口径，我国宜建设独立的科学能力评测体系，以真实科研产出而非单次竞赛分数衡量价值。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-7">
+      <h2 class="news-title">Pluto Security披露AI IDE零点击RCE风险：多款VS Code衍生编辑器未合并上游补丁</h2>
+      <div class="news-meta">发布时间：2026-12-23（北京时间，原披露12-21）　|　来源：Pluto Security / The AI Signal　|　<a href="https://theaisignal.dev/posts/ai-ides-folder-open-trust-bypass" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">安全机构Pluto Security披露编号为CVE-2026-70094的零点击远程代码执行隐患：VS Code内置JavaScript调试器允许代码仓库指定打开文件夹时自动运行的程序，却未校验该文件夹是否已被用户信任，导致受限模式与信任提示被绕过。微软已于2026年11月10日在VS Code 1.145.3修复，但基于VS Code二次开发的AI编程工具需自行合并上游补丁，多款产品明显滞后：测试确认Google Antigravity IDE 2.8.0、Anysphere Grok Build 3.34.14、Posit Positron 2026.11.1-4仍存漏洞；Cognition已于12月8日在Devin Desktop 3.17.16修复，亚马逊Kiro 1.7.25据称含修复组件但未经测试确认。Pluto称已发现武器化概念验证代码，并指出开发者主机集中存放源码、云凭据与SSH密钥，打开陌生目录即可能触发攻击。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>AI编程工具通过“分叉”快速获得生态，却把上游安全维护责任留在下游，这一供应链治理漏洞对国内开发者与企业同样现实。对我国：一是研发主机是通往代码仓库、云账号与交付链的跳板，企业应盘点全部AI IDE及其底层VS Code版本（可通过product.json核查），在修复前限制打开外部来源目录、改用浏览器或一次性虚拟机审阅；二是国产AI编程工具若基于开源编辑器构建，必须建立上游CVE跟踪与强制合并机制，把“补丁同步时长”纳入产品安全指标；三是信创生态建设不能只看功能与模型能力，底层组件供应链的可追溯与快速响应同样是自主可控的重要组成。</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ 商业动态 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">商 业 动 态</div>
+    <article class="news-item" id="news-8">
+      <h2 class="news-title">英伟达2026年投资至少700亿美元，被市场冠以“AI央行”称号</h2>
+      <div class="news-meta">发布时间：2026-12-23 16:30（北京时间）　|　来源：金融界 / 网易财经　|　<a href="https://www.163.com/dy/article/LERKP2830519QIKK.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月23日，据财闻援引市场数据，2026年英伟达大幅加码对外投资，全年至少投入700亿美元，除芯片供应商外还扮演关键融资引擎角色，被市场称为“AI央行”。Dealroom统计显示，英伟达2026年参与企业融资轮次达148轮，2025年为97轮，资金覆盖前沿AI实验室、新兴云服务商、AI全栈企业与初创公司；重点被投对象包括OpenAI的1220亿美元融资轮、Anthropic的300亿美元G轮（其中单独斥资100亿美元购入股份）以及xAI的200亿美元E轮，并向CoreWeave、Nebius、Nscale及Lumentum、Coherent、Marvell等分别投资10亿至20亿美元。监管文件显示，自2026年1月末开启的2027财年前9个月，其股权证券采购规模达580亿美元，上年同期不足50亿美元；与此同时，华盛顿方面的联邦及州级调查压力正在上升。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>“供应商融资—客户采购—收入确认”的循环进一步固化，英伟达正以资本把芯片、云与模型厂商绑进同一张资产负债表，对我国既是竞争压力也是警示。一是该闭环在需求上行期放大订单与估值，一旦资本开支降温，抵押设备贬值与交叉偿付风险会同步传导，我国推进“人工智能+”与算力网建设应坚持以真实业务需求牵引，规范高杠杆扩张；二是英伟达借投资锁定OpenAI、Anthropic等生态入口，国产芯片与模型厂商需以产业资本加场景联合的方式补齐生态厚度；三是联邦与州级调查压力上升说明该模式本身存在监管不确定性，我国企业可借此窗口加速自主算力与开源模型的协同替代。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-9">
+      <h2 class="news-title">澜昆微完成数亿元Pre-A轮融资，聚焦微环硅光与光电协同互连芯片</h2>
+      <div class="news-meta">发布时间：2026-12-23（北京时间）　|　来源：新浪财经　|　<a href="http://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-23/doc-inkfcifh0842546.shtml" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月23日消息，上海澜昆微电子科技有限公司宣布完成数亿元Pre-A轮融资，本轮由达晨财智、芯联资本领投，国中资本、德同资本与京国瑞跟投，锦秋基金、隆湫资本等老股东连续追加投资，投资方覆盖大模型生态、GPU芯片、算力整机、高速基板、晶圆代工等上下游环节。据公开资料，澜昆微成立于2024年5月，总部位于上海，创始团队源自清华大学、中科院及海内外头部光电芯片企业，在北京、上海、深圳三地布局，聚焦微环硅光与光电协同全栈能力；2026年9月曾联合格罗方德推出符合OCI MSA标准的光电融合集成收发芯片Denali，单芯片最高带宽达3.2Tb/s。本轮资金将用于产品研发与量产导入。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>随着单集群规模迈向十万卡级，铜互连在带宽密度与功耗上逼近极限，硅光互连成为国产算力“以系统补单卡”的关键环节。对我国：一是上下游产业资本联合领投，说明光互连已从配套器件升级为算力集群的核心约束，有利于加快“芯片—光模块—交换—整机”协同定义与国产替代；二是微环硅光与OCI MSA标准属国际前沿方向，国内团队若能形成可规模量产的低成本方案，可在超节点互连上绕开部分高端电芯片限制；三是需警惕硅光制造工艺、封装耦合与良率门槛较高，融资之后应以真实集群部署、误码率与功耗指标验证落地能力，避免停留在样品与标准跟随阶段。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-10">
+      <h2 class="news-title">月之暗面发布首款Flash模型Kimi K3.2 Flash，主打低价并计划开放权重</h2>
+      <div class="news-meta">发布时间：2026-12-23（北京时间，模型12-22发布）　|　来源：天天基金 / 东方财富　|　<a href="https://fund.eastmoney.com/a/202612233962165481.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月23日多家财经媒体集中报道月之暗面首款Flash轻量化模型Kimi K3.2 Flash。该模型延续100万Token长上下文，原生支持图像与视频输入，API定价为每百万Token输入2元、输出8元、缓存命中输入仅0.04元，较10月上线的K3.1 Pro（输入13元、输出68元）大幅下调，并计划在未来数周内开放模型权重。官方同时说明，在更高难度任务上K3.1 Pro能力仍更强，并列出回答过长、Max档位过度思考等已知局限。据报道，该模型已针对华为昇腾950DT、平头哥真武M890等国产芯片完成适配，并上线Kimi Work、Kimi Code、Kimi.com与App，豆包工作等平台相继宣布接入。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>国产模型把百万上下文与多模态压到“分厘级”缓存价，并同步适配国产芯片，是“低成本推理+自主算力”双向咬合的积极信号。对我国：一是Flash档位承接智能体高频子任务与长上下文检索，价格下探将直接拉动企业侧调用规模，有利于把国内庞大的Token需求留在国产模型与国产推理集群；二是发布即适配昇腾、真武等国产芯片，说明“国芯配国模”的协同节奏已压缩至发布同期，是应对高端GPU受限的现实缓冲；三是需客观看待官方关于“高难任务仍由Pro带队”的定位，国产模型应在保持价格优势的同时补齐长程规划与稳定性，避免低价竞争稀释高端能力投入。</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ 政策风向 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">政 策 风 向</div>
+    <article class="news-item" id="news-11">
+      <h2 class="news-title">发改委、国家数据局部署“数据赋能服务业扩能提质行动”，提出数据即服务与一体化算力调度</h2>
+      <div class="news-meta">发布时间：2026-12-23 21:40（北京时间）　|　来源：国家数据局 / 中国政府网　|　<a href="https://www.nda.gov.cn/sjj/swdt/xwfb/1223/20261223214055249701715_pc.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月23日，国家发展改革委、国家数据局发布消息，联合印发《关于开展数据赋能服务业扩能提质行动的通知》（发改数据〔2026〕1801号），部署数据赋能生产性服务业转型升级、生活性服务业提质惠民、服务业开放合作促进行动与夯基行动四大任务共16项举措。文件提出加力支持软件、研发、数据等无形资产投资，发展“数据即服务”新业态，整合知识图谱与行业数据发展专业化智能软件服务；推进医疗、医保、医药“三医”数据合规融合与智能辅助诊疗；构建全国一体化公共数据资源登记体系，加强全国一体化算力监测调度，支持可信数据空间建设，并鼓励探索“数据换数据、换订单、换服务、换模型、换场景”等流通模式，支持自贸试验区与海南自贸港在数字经济领域先行先试。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>政策重心正从“建系统、提信息化”转向把数据作为可登记、可计价、可交易的生产要素配置，与美方以出口管制切割算力供应链形成路径对照。对我国：一是“数据即服务”与公共数据授权运营定价机制，有望为国产模型提供合规、高质量的行业语料，缓解高质量数据短缺；二是“全国一体化算力监测调度”与“数据换模型”等模式，有助于把分散的算力与场景串成可结算的公共服务，降低中小企业智能化门槛；三是落实关键在于统一数据产权登记、计量接口与收益分配规则，防止补贴驱动的低效调用与重复建设，并同步守住医疗、金融等敏感数据的安全底线。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-12">
+      <h2 class="news-title">黄仁勋再次呼吁放开美国芯片出口，称力争美国AI与芯片体系占全球80%至90%份额</h2>
+      <div class="news-meta">发布时间：2026-12-23 17:46（北京时间）　|　来源：参考消息 / 新浪新闻　|　<a href="http://k.sina.com.cn/article_1887344341_707e96d502001z87g.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月23日，《参考消息》报道英伟达CEO黄仁勋在12月22日发布的一段《No Priors》播客采访中再次呼吁让美国芯片广泛流向海外。此前美国国会于12月21日审议通过《2026年出口管制现代化法案》，涵盖《硬件技术控制多边协同法案》（MATCH法案）《人工智能监管法案》《芯片安全法案》《阻止美国人工智能被窃取法案》及《2018年出口管制改革法》修订案；美国总统特朗普称仍在考虑是否否决。黄仁勋表示，美国不仅要在芯片领域保持领先，还要在人工智能产业的每一个层面保持领先，“我们希望美国的人工智能技术体系、芯片技术体系占据全球80%乃至90%的份额”，数据中心、云服务与模型同样应占全球约90%份额。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>这番表态把美方“限制对华”与“占据全球九成份额”两套叙事之间的张力摆到台面，值得我国辨明其商业与战略双重意图。一是英伟达的全球市场份额诉求与国会法律化管制直接冲突，说明美方内部在“技术领先”与“全面封锁”之间尚未形成一致，欧盟、荷兰等盟友亦对域外效力表达异议，我国可利用产业界分歧争取空间；二是“芯片+云+模型九成份额”的愿景实质是构建全栈垄断，即便短期放松部分出口，也不能改变高端算力长期受制于人的风险，国产替代与自主生态建设不可松懈；三是应持续跟踪法案是否获总统签署及商务部实施细则，提前做好远程算力、芯片追踪等条款的合规预案。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-13">
+      <h2 class="news-title">《广州市人工智能发展促进条例》发布会举行：2030年智算规模目标70万至100万P</h2>
+      <div class="news-meta">发布时间：2026-12-23（北京时间）　|　来源：新浪新闻　|　<a href="http://k.sina.com.cn/article_2131593523_7f0d893302001rbhr.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月23日，《广州市人工智能发展促进条例》新闻发布会在广州市新闻发布厅举行，市人大常委会法工委、市发展改革委、市科技局、市工业和信息化局、市政务和数据局负责人介绍条例情况并答记者问。条例将于2027年1月1日起施行，以应用场景需求清单、技术供给清单、政策支持清单“三张清单”推动场景开放，目标到2030年全市智能算力规模达70万至100万P，打造4个城市级算力枢纽、4个特色算力园区，构建“4+4+N”体系。据介绍，广州算力网规划建设实施方案近期印发，储备项目超70个、总投资近1000亿元；今年以来13个大中型算力中心项目获批，全部建成后智算规模将突破13万P、2027年底有望破20万P；今年新增备案大模型109款、累计177款，居全省第一、全国第三。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>地方立法与千亿级算力投资同步落地，反映我国AI政策正从“补贴引导”走向“制度保障+基础设施前置”。对我国：一是用条例固化“三张清单”场景开放机制，有助于把政府与国企的真实需求转化为国产模型与国产算力的试验场，形成“场景—数据—产品”闭环；二是70万至100万P的2030目标与近千亿元储备项目将带动服务器、光模块、液冷与调度平台需求，应优先在新增算力中提高国产芯片与国产软件栈占比，避免财政投资形成对单一外部生态的路径依赖；三是需以集群实际利用率、单位Token成本和产业新增产值考核算力建设成效，防止低水平重复建设与“建而不用”。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-14">
+      <h2 class="news-title">CNNIC第58次报告：我国生成式AI用户达7.11亿人，重点行业AI渗透率突破80%</h2>
+      <div class="news-meta">发布时间：2026-12-23（北京时间）　|　来源：中国互联网络信息中心 / IT之家　|　<a href="http://k.sina.com.cn/article_5953189932_162d6782c067056qz0.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月23日，中国互联网络信息中心（CNNIC）发布第58次《中国互联网络发展状况统计报告》。报告显示，截至2026年9月，我国网民规模达11.34亿人、较2025年12月增长836万人，互联网普及率达80.7%；生成式人工智能用户规模达7.11亿人、较2025年12月增长1.09亿人，普及率达50.6%，首次跨过半数门槛。2026年1至9月，我国人工智能产业延续高速增长，重点行业的人工智能整体渗透率突破80%；截至2026年10月，累计有1245款生成式人工智能服务完成备案、955款生成式人工智能应用或功能完成登记。同期，依托AI能力实现字幕翻译、声线匹配的微短剧出海增长强劲，海外应用已突破300款，预计2026年出海规模达60亿至90亿美元。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>7.11亿用户与过半普及率意味着中国已形成全球规模最大的生成式AI应用市场，这是我国最难以被外部封锁削弱的结构性优势。一是庞大的真实使用需求为国产模型提供持续迭代的反馈数据，也能摊薄推理基础设施的固定成本，有利于“低价高质”路线跑通商业闭环；二是重点行业渗透率超80%与1245款备案服务表明AI已深入金融、医疗、政务等高敏感场景，应把内容安全、数据合规、算法审计与备案动态管理做实，防范规模化应用带来的系统性风险；三是微短剧等文化产品借AI加速出海，提示我国可把“模型+内容+场景”打包为数字化出海能力，同时完善版权与肖像权规则。</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ 国防应用 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">国 防 应 用</div>
+    <article class="news-item" id="news-15">
+      <h2 class="news-title">美媒披露2026年度美军加速AI应用5大事件：“梅文”系统38天打击1.3万个目标</h2>
+      <div class="news-meta">发布时间：2026-12-23 16:07（北京时间）　|　来源：突破防务 / 腾讯新闻　|　<a href="https://news.qq.com/rain/a/20261223A0DDDR00" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月23日，据突破防务网站12月22日报道，2026年美军AI技术应用加速由试验验证向日常办公和实战运用拓展，报道回顾年度五大事件：一是国防部推进AI研发管理改革，启动6项“领跑项目”，将多个AI相关机构集中交由研究与工程副部长、首席技术官统管；二是GenAI.mil平台上谷歌Gemini智能体设计工具上线5周内，军方人员创建逾10万个非机密网络AI智能体、累计使用超110万次；三是在对伊朗军事行动中大规模使用帕兰提尔（Palantir）“梅文”（Maven）智能系统生成式工具，首席数字与AI官斯坦利称策划人员38天内打击了13000个目标，此前还首次公开报道用AI辅助制定抓捕委内瑞拉总统马杜罗的行动计划；四是美陆军特种部队新增机器人技术员军事职业岗位（MOS 390A）并完成首批培训；五是面对伊朗威胁，无人水下航行器成为扫雷“唯一手段”。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>这份年度盘点显示美军正从“单点试验”转入“组织改革+实战数据+专业兵种”的体系化推进，值得高度警惕。一是“梅文”系统38天1.3万个目标与GenAI.mil十万智能体，说明AI已嵌入目标识别、任务规划与非密办公流程，在压缩“发现—决策—打击”链路的同时也放大对商业供应商与数据链路的依赖；二是新增机器人技术员军职，反映无人装备维护、编程与现场改造成独立能力，对我军无人化人才体系建设具有参照意义；三是上述战果多来自美方单方口径，且自主系统可靠性、误伤与人在回路争议未解，我国应加快自主C4ISR与情报融合软件、低成本反无人及抗干扰能力建设，并坚持打击授权的人类控制原则。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-16">
+      <h2 class="news-title">美防务官员剖析自主作战司令部组建难题，空军新设AWIC统筹无人机与机器人</h2>
+      <div class="news-meta">发布时间：2026-12-23（北京时间）　|　来源：DefenseScoop　|　<a href="https://defensescoop.com/2026/12/23/autonomous-warfare-command-project-agincourt-industry-day/" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月23日，DefenseScoop两篇报道聚焦美军自主作战体系建设。按“阿金库尔计划”（Project Agincourt）推进，五角大楼拟于2027年10月正式成立四星职能作战司令部——自主作战司令部（Autowarcom），未来10个月需打通联合作战需求与各军种预算、采办流程之间的断层。南方司令部司令多诺万上将指出，战区联合作战需求与采办、预算“脱节”，若只把装备作为“服务机器人”交付将难以适配不同战区；联合机构特遣部队401司令罗斯准将称反无人协同是“棘手的难题”，强调硬件必须配套训练与保障；海军机器人与自主系统项目主管米勒透露，无人艇在美军中央司令部责任区累计使用已近2000小时，持续性保障成为新负担。同期，美国空军成立自主作战整合小组（AWIC），由11月任命的首位自主作战主任艾伦·马特尼少将领导，直接向空军副参谋长汇报，统筹攻防无人机与机器人需求及预算，并联动太空军。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>美军把无人与自主力量推向独立四星司令部，却暴露出需求、采办、训练与保障“最后一公里”的组织摩擦，这对我军既是压力也是可研究的窗口。一是“先设机构、再理流程”的路径表明，无人化竞争不止于平台性能，更取决于跨军种需求生成、快速采办与持续保障的制度化能力，我方应同步完善体系化论证与试验鉴定机制；二是近2000小时的无人艇使用数据说明规模化列装后运维与人员训练成本迅速上升，低成本可消耗与高端可持久平台需分层规划；三是AWIC把太空军纳入统筹，凸显空中—太空—无人协同趋势，我国应加强星地一体指挥链路、抗干扰与反无人体系对抗研究，并密切跟踪其2027年10月成军节点。</p>
+      </div>
+    </article>
+
+    <article class="news-item" id="news-17">
+      <h2 class="news-title">韩国启动多部门未来国防研发政策协商会，加速民间AI与无人机技术转用于军事</h2>
+      <div class="news-meta">发布时间：2026-12-23 15:48（北京时间）　|　来源：亚洲日报　|　<a href="https://www.ajudaily.com/view/20261223154870009" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月23日，韩国科技部、国防部与军购厅在首尔政府大楼召开第一次“未来国防研发政策协商会”，建立将人工智能、无人机等民间先进技术快速导入国防领域的多部门合作体系。三方由科技部第一副部长具赫采、国防部副部长李斗熙、军购厅长金日东共同担任联合主席，将围绕民军间技术、人才与研究基础设施共享、共同课题规划、试验认证设施互用开展政策挖掘与制度改进，并正式启动由人工智能、自动化、无人机复合、材料、能源、网络、电子战、量子、宇宙等七个技术分科组成的“国防先进技术协商体”。韩国政府正为明年1月科技关系部长会议检查《以科学技术为基础的未来国防创新战略》基本方向，拟摆脱以单一技术、小规模课题为中心的研发规划，转向围绕未来战场场景与军队任务的任务导向型研发，以应对战场形态变化与人口减少导致的兵源短缺。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>中等强国以“民技军用+任务导向”重组国防研发，反映AI与无人机正成为全球防务创新的通用抓手，也折射出少子化背景下“以技术补兵源”的共同焦虑。对我国：一是韩国把AI、无人机、网络与电子战纳入统一协商体并打通试验认证设施，其跨部门协同机制可作为观察邻国国防创新组织形态的样本，需跟踪其后续共同课题与实战化验证进度；二是半岛方向无人化与智能化装备投入上升，将影响地区力量平衡与危机稳定性，我方应保持态势感知与反制能力储备；三是我国具备更完整的民用AI与无人机产业链，可进一步畅通“民技军用”的合规通道与试验鉴定体系，在坚持人在回路和审慎军控原则的前提下，把产业优势转化为体系化防御能力。</p>
+      </div>
+    </article>
+  </div>
+
+  <nav class="issue-nav">
+      <a class="nav-item nav-prev" href="2026-12-23.html"><svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><path d="M9.5 3L4.5 7.5L9.5 12M4.8 7.5H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>上一期 · 12月23日</span></a>
+      <a class="nav-item nav-index" href="../archive/2026.html">
+        <svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><path d="M2.5 3.5h10M2.5 7.5h10M2.5 11.5h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>2026 年归档</span>
+      </a>
+      <span class="nav-item nav-disabled">下一期 · 尚未发布</span>
+      <a class="nav-item nav-rss" href="../feed.xml">
+        <svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><circle cx="3.2" cy="11.8" r="1.4" fill="currentColor"/><path d="M2.4 7.6a5 5 0 015 5M2.4 4a8.6 8.6 0 018.6 8.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg>
+        <span>RSS</span>
+      </a>
+    </nav>
+
+  <footer class="footer">
+    本速报由 AI 自动检索公开信源并生成，仅供研究参考。原始新闻版权归原媒体所有，点击标题下方链接可阅读原文。<br>
+    智武防务人工智能每日速报 · GLOBAL AI DAILY · 聚焦中国视角
+  </footer>
+
+</div>
+</body>
+</html>
