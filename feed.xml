@@ -5,8 +5,16 @@
     <link>https://sakirubyishere.github.io/ai-daily-briefing/</link>
     <description>全球人工智能每日动态综述，五大分类，聚焦中国视角</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:00:00 +0800</lastBuildDate>
     <atom:link href="https://sakirubyishere.github.io/ai-daily-briefing/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>摩尔线程披露全国产化「庐山」工程，联手京东冲刺十万卡级智算集群</title>
+      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-31.html</link>
+      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-31.html</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0800</pubDate>
+      <description>本期共 16 条。算力硬件 4；技术进展 3；商业动态 3；政策风向 3；国防应用 3</description>
+      <category>2026年12月31日</category>
+    </item>
     <item>
       <title>摩尔线程C256超节点训练吞吐称达英伟达GB300 NVL72的106%，启动全国产化「庐山」工程</title>
       <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-12-30.html</link>
@@ -238,14 +246,6 @@
       <pubDate>Fri, 20 Nov 2026 08:00:00 +0800</pubDate>
       <description>本期共 16 条。算力硬件 3；技术进展 3；商业动态 4；政策风向 3；国防应用 3</description>
       <category>2026年11月20日</category>
-    </item>
-    <item>
-      <title>马斯克：预计SpaceX不会向OpenAI出售任何算力</title>
-      <link>https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-11-19.html</link>
-      <guid isPermaLink="true">https://sakirubyishere.github.io/ai-daily-briefing/issues/2026-11-19.html</guid>
-      <pubDate>Thu, 19 Nov 2026 08:00:00 +0800</pubDate>
-      <description>本期共 13 条。算力硬件 3；技术进展 2；商业动态 4；政策风向 2；国防应用 2</description>
-      <category>2026年11月19日</category>
     </item>
   </channel>
 </rss>

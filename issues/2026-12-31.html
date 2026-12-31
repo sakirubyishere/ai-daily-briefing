@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="headline" content="摩尔线程披露全国产化「庐山」工程，联手京东冲刺十万卡级智算集群">
+<meta name="idx-title" content="国产「庐山」工程打通全链条，谷歌TPU追平英伟达">
+<title>智武防务人工智能每日速报 — 2026年12月31日</title>
+<style>
+  :root{
+    --paper:#f3ead3;
+    --paper-edge:#e2d4b0;
+    --ink:#262019;
+    --ink-soft:#564b3c;
+    --red:#7c1f1f;
+    --rule:#262019;
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background:#cdbf9e;
+    background-image:radial-gradient(circle at 50% 0%, #d8caa6 0%, #c2b389 100%);
+    font-family:"Noto Serif SC","Songti SC",STSong,SimSun,Georgia,"Times New Roman",serif;
+    color:var(--ink);
+    padding:40px 14px 64px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .paper{
+    max-width:860px; margin:0 auto;
+    background:var(--paper);
+    background-image:
+      repeating-linear-gradient(0deg, rgba(120,90,40,.018) 0 2px, transparent 2px 4px);
+    padding:50px 54px 60px;
+    box-shadow:0 14px 48px rgba(40,25,10,.45);
+    border:1px solid var(--paper-edge);
+    position:relative;
+  }
+  .paper::after{
+    content:""; position:absolute; inset:0; pointer-events:none;
+    box-shadow:inset 0 0 60px rgba(90,60,20,.18);
+  }
+
+  /* ===== 板头 ===== */
+  .masthead{ text-align:center; border-bottom:3px double var(--rule); padding-bottom:14px; }
+  .masthead .kicker{
+    font-size:12px; letter-spacing:8px; color:var(--ink-soft);
+    text-transform:uppercase; margin-bottom:10px;
+  }
+  .masthead .title{
+    font-size:44px; font-weight:900; letter-spacing:7px; margin:0;
+    line-height:1.12; color:var(--ink);
+    text-shadow:0 1px 0 rgba(255,255,255,.25);
+  }
+  .masthead .sub{
+    font-size:13px; letter-spacing:5px; color:var(--ink-soft);
+    margin-top:8px;
+  }
+  .dateline{
+    display:flex; justify-content:space-between; align-items:center;
+    font-size:12.5px; letter-spacing:2px; color:var(--ink-soft);
+    border-bottom:1px solid var(--rule); padding:7px 2px; margin-top:10px;
+  }
+  .dateline .edition{ color:var(--red); font-weight:700; letter-spacing:3px; }
+
+  /* ===== 今日新闻速览 ===== */
+  .overview{
+    border:1.5px solid var(--rule); padding:16px 20px; margin:22px 0 8px;
+    background:rgba(124,31,31,.045);
+  }
+  .overview h3{
+    margin:0 0 10px; font-size:16px; letter-spacing:6px; text-align:center;
+    color:var(--red);
+  }
+  .overview p{ margin:0; font-size:14.5px; line-height:1.95; text-align:justify; }
+
+  /* ===== 类别分栏 ===== */
+  .cat-section{ margin-top:6px; }
+  .cat-head{
+    text-align:center; margin:30px 0 6px; font-size:18px; font-weight:800;
+    letter-spacing:6px; color:var(--ink);
+  }
+  .cat-head::before, .cat-head::after{
+    content:"◆"; color:var(--red); font-size:11px; margin:0 12px; vertical-align:middle;
+  }
+
+  /* ===== 新闻模块 ===== */
+  .news-item{ border-top:1px solid var(--rule); padding:16px 0 18px; }
+  .news-item:first-of-type{ border-top:none; }
+  .news-title{ font-size:21px; font-weight:800; margin:2px 0 7px; line-height:1.38; }
+  .news-meta{
+    font-size:12px; color:var(--ink-soft); font-style:italic;
+    margin-bottom:11px; letter-spacing:.4px;
+  }
+  .news-meta a{ color:var(--red); text-decoration:underline; }
+  .news-brief{ font-size:14.5px; line-height:1.98; text-align:justify; margin:0 0 13px; }
+  .news-value{
+    border-left:3px solid var(--red); padding:7px 0 7px 15px;
+    background:rgba(124,31,31,.05);
+  }
+  .news-value .vlabel{
+    font-weight:800; color:var(--red); font-size:14px; letter-spacing:1px;
+  }
+  .news-value p{ margin:7px 0 0; font-size:13.5px; line-height:1.95; text-align:justify; }
+
+  .empty{ font-size:13.5px; color:var(--ink-soft); font-style:italic; text-align:center; padding:14px 0; }
+
+  /* ===== 页脚 ===== */
+  .footer{
+    border-top:3px double var(--rule); margin-top:34px; padding-top:12px;
+    text-align:center; font-size:11px; color:var(--ink-soft); letter-spacing:1px; line-height:1.8;
+  }
+  @media (max-width:600px){
+    .paper{ padding:32px 22px 40px; }
+    .masthead .title{ font-size:32px; letter-spacing:3px; }
+  }
+</style>
+
+<style id="issue-nav-style">
+.issue-nav{
+  display:flex;align-items:center;justify-content:center;gap:16px;
+  margin:34px 0 4px;padding:20px 0;border-top:1px solid #262019;border-bottom:1px solid #262019;
+  font-family:"Noto Serif SC","Songti SC",STSong,SimSun,Georgia,serif;
+}
+.issue-nav .nav-item{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:12px 18px;border:1px solid #C9B78E;background:#EDE2C6;
+  color:#7C1F1F;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:1px;
+  white-space:nowrap;transition:background .15s,color .15s;
+}
+.issue-nav .nav-item:hover{background:#262019;color:#F3EAD3;}
+.issue-nav .nav-index{background:#262019;border-color:#262019;color:#F3EAD3;letter-spacing:2px;}
+.issue-nav .nav-index:hover{background:#7C1F1F;border-color:#7C1F1F;color:#F3EAD3;}
+.issue-nav .nav-rss{background:transparent;border-color:#D8CBAA;color:#8A7B63;letter-spacing:1px;}
+.issue-nav .nav-rss:hover{background:#EDE2C6;border-color:#C9B78E;color:#7C1F1F;}
+.issue-nav .nav-disabled{color:#8A7B63;background:transparent;border-color:#D8CBAA;cursor:default;}
+.issue-nav .nav-disabled:hover{background:transparent;color:#8A7B63;}
+@media (max-width:600px){
+  .issue-nav{flex-wrap:wrap;gap:10px;}
+  .issue-nav .nav-item{font-size:12px;padding:10px 14px;}
+}
+</style>
+</head>
+<body>
+<div class="paper">
+
+  <!-- ============ 板头 ============ -->
+  <header class="masthead">
+    <div class="kicker">Global Artificial Intelligence Daily</div>
+    <h1 class="title">智武防务人工智能每日速报</h1>
+    <div class="sub">全 球 人 工 智 能 动 态 综 述</div>
+  </header>
+  <div class="dateline">
+    <span>2026年12月31日　星期四</span>
+    <span class="edition">每 日 一 刊 · 手 动 生 成</span>
+  </div>
+
+  <!-- ============ 今日新闻速览 ============ -->
+  <section class="overview">
+    <h3>今 日 新 闻 速 览</h3>
+    <p>本期覆盖2026年12月30日（北京时间）全球AI动态，呈现「国产算力全链条突围、芯片格局松动、资金闭环承压、监管与自主化并进」四条主线。硬件侧，摩尔线程宣布全国产化「庐山」工程打通全链条并联手京东冲刺十万卡集群，海光「深算四号」与曙光超节点协同亮相；同期路透披露谷歌TPU明年产量或追平英伟达，美光2027年HBM已售罄。模型侧，蚂蚁百灵扩展扩散语言模型、面壁开源全双工全模态智能体，清华NeuroPlato跨物种脑信号解码胜出。产业侧，博通为甲骨文采购OpenAI定制芯片提供157亿美元贷款，OpenAI营收增速放缓令万亿美元IPO承压，蚂蚁灵波获60亿元A轮。政策与国防侧，美国五大AI巨头CEO约定同台赴国会作证，上海发布「模塑申城」攻关10万亿参数基模，英乌共建主权国防AI数据平台、自主反无人机拦截弹交付前线。</p>
+  </section>
+
+  <!-- ============ 算力硬件 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">算 力 硬 件</div>
+    <article class="news-item" id="news-1">
+      <h2 class="news-title">摩尔线程披露全国产化「庐山」工程，联手京东冲刺十万卡级智算集群</h2>
+      <div class="news-meta">发布时间：2026-12-30 18:51（北京时间）　|　来源：界面新闻 / 芯东西　|　<a href="https://www.jiemian.com/article/15506709.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日，摩尔线程2026 MUSA开发者大会（MDC 2026）在北京披露全国产化「庐山」工程进展与产业合作。创始人张建中手持第一片全国产化晶圆宣布，工程已贯穿芯片设计、晶圆制造、封装测试、模组与加速卡、整机服务器、超节点及智算集群，打通先进算力全链条国产化；他同时称当前中美AI算力之比约为1:7，短板在芯片供应，明年参数量10万亿以上的大模型才有可能跻身全球前三。京东集团技术委员会主席曹鹏透露，今年已用一万多张S5000搭建智算集群并完成140小时训练压力测试，计划2027年与摩尔线程共建十万卡级集群。大会还展示基于摩尔线程GPU的1.188万亿参数模型训练推进情况，MUSA生态开发者突破100万人。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>这是国产GPU从「单卡可用」迈向「全链条可交付」的关键一步，直接对应美方《2026年出口管制现代化法案》把芯片、云服务与设备维保全线纳入管制的外部压力。对我国而言，一是「国芯训国模」由互联网大厂以万卡级真实订单承接，比政策采购更能检验集群稳定性与软件栈成熟度；二是以超节点、液冷和高速互连对冲单卡制程差距，已形成与海外系统级方案正面对标的工程路径，须尽快补齐HBM与先进封装短板；三是「1:7算力比」与「十万卡门槛」也提示不能只凭厂商口径判断性能，应以集群有效利用率、长周期训练完成率与单位Token成本作为验收标尺，防止资本热度先行于商业兑现。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-2">
+      <h2 class="news-title">海光「深算四号」与中科曙光scaleX超节点协同，综合算力约英伟达B300六至七成</h2>
+      <div class="news-meta">发布时间：2026-12-30 17:41（北京时间）　|　来源：证券市场周刊　|　<a href="https://www.163.com/dy/article/LFDPJQLP0519L38V.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日《证券市场周刊》梳理海光信息与中科曙光在光合组织2026人工智能创新大会（HAIC 2026）上同步推出的新一代算力方案：海光「深算四号（DCU-4G）」配备288GB显存、7.2TB/s带宽，晶体管2900亿颗，FP16 Tensor稠密算力1.6 PFLOPS，新增MXFP4与NVFP4支持，并引入金刚石均热层及复合材料散热片，综合算力约为英伟达B300的60%至70%；中科曙光发布搭载国产高端GPU的scaleX系列超节点及十万卡超集群设计，scaleX192在算力卡数达GB300 NVL72的2.67倍基础上实现1.12至1.66倍算力性能。两者依托HSL总线一致性互联与第二代Scale-up高速互连协同，支持P/D（预填充/解码）分离一体化部署。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>「单卡约为海外旗舰六至七成、系统级靠规模与互联反超」正是国产算力在制程受限条件下最现实的解法，与摩尔线程同日进展形成双线呼应。对我国有三重意义：一是国产CPU与DCU一致性互联、超节点高速互连与液冷散热协同，有助于把硬件短板转化为系统级可控能力，并降低对海外高速互连芯片的依赖；二是288GB大显存与MXFP4/NVFP4支持直指长上下文推理与高并发智能体负载，契合国内以推理为主的真实需求结构；三是「约六至七成」仍属对比口径，须以第三方同任务吞吐、集群可用率与每瓦Token成本核验，并加快国产软件栈对主流框架的持续适配，避免系统参数漂亮而生态落地滞后。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-3">
+      <h2 class="news-title">美光2027年HBM供应全部售罄，存储紧缺推高AI算力全链成本</h2>
+      <div class="news-meta">发布时间：2026-12-30 12:16（北京时间）　|　来源：第一财经　|　<a href="https://www.163.com/dy/article/LFD708S80519DDQ2.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日第一财经报道，美光科技在最新一季业绩会上透露，公司2027年高带宽存储器（HBM）供应已全部售罄，价格和供应量均已确定。AI基础设施巨额投入带动存储、功率器件、PCB与MLCC等品类涨价扩产：世界半导体贸易统计组织（WSTS）预计2026年全球存储芯片销售额同比增长约345%、规模首次突破1万亿美元，占半导体市场比重超一半；QY Research测算AI基础设施直接贡献了今年全球半导体新增销售额约三分之一。美光指出，同等比特产出下HBM3E所需晶圆约为标准DRAM的3倍，HBM4E接近4倍、HBM5将超5倍，持续挤占先进DRAM产能；TrendForce数据显示一季度传统DRAM合约价环比上涨约93%至98%，供电与板材同步吃紧。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>HBM售罄与DRAM涨价把AI算力竞争的瓶颈进一步前移到存储与配套供应链，对我国形成成本压力与替代窗口并存的局面：一方面，海外HBM产能被长约锁定、晶圆消耗成倍上升，国产AI加速器获取高端存储的难度与议价成本同步抬升，须加快国产HBM、近存计算与存算一体架构的工程化验证，降低对单一海外存储的依赖；另一方面，通用DRAM供给被HBM抽紧，为长鑫等国内存储厂商承接标准内存与企业级SSD市场打开现实窗口，应抓紧良率与产能爬坡。同时，内存涨价正在改变数据中心成本账，国产DPU与推理调度可通过减少独立内存配置、提升KV缓存效率形成差异化优势。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-4">
+      <h2 class="news-title">路透：谷歌自研TPU明年产量或追平英伟达，大客户加速评估替代方案</h2>
+      <div class="news-meta">发布时间：2026-12-30（北京时间）　|　来源：财联社 / 经济观察网　|　<a href="https://www.cls.cn/detail/2576290" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日财联社、经济观察网等援引路透社报道，英伟达在AI芯片市场的绝对主导地位正出现松动。谷歌正扩大自研张量处理单元（TPU）的对外销售，不再仅供自家数据中心，预计2027年在台积电等代工厂的芯片产量将大致追平英伟达；Meta已同意承租谷歌与黑石合资企业Crux AI所持2027年大部分TPU产能。八位熟悉行业的人士表示，AMD与谷歌方案越来越多进入客户备选清单，AI驱动的新型软件工具降低了企业对CUDA软件生态的依赖，部分分销商反映近期订单取消量增加。不过英伟达需求依旧旺盛，并预计下一财年营收增长约75%、规模有望突破7000亿美元，客户议价权则明显提升。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>英伟达护城河松动的直接原因是「自研ASIC+开放软件栈」双重挤压，这对我国算力战略具有正反两面的参照价值：一是谷歌以TPU外售、Meta以租代买、微软坚持供应多元化，印证「多源供给+定制推理芯片」是全球头部买家的共同选择，我国互联网大厂推进国产芯片与自研加速器并行，方向上与产业演进一致；二是CUDA壁垒被AI内核生成与异构软件削弱，恰好为国产GPU、DCU的算子适配和框架迁移降低追赶成本，应把「AI for Kernel」纳入国产软件栈工具链；三是必须清醒看到，所谓「追平」指的是代工产量而非单卡性能或生态，国产算力仍不能放松在高端制程、HBM与高速互连上的系统级攻关。</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ 技术进展 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">技 术 进 展</div>
+    <article class="news-item" id="news-5">
+      <h2 class="news-title">清华提出跨模态、跨物种通用大脑基础模型NeuroPlato，8项对比全胜Meta UBM</h2>
+      <div class="news-meta">发布时间：2026-12-30 10:06（北京时间）　|　来源：机器之心 / DoNews　|　<a href="https://www.jiqizhixin.com/articles/2026-12-30-2" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日，清华大学贾晓轩、王立元团队发布并开源跨模态、跨物种通用大脑基础模型NeuroPlato（论文arXiv:2612.24909）。模型汇集16个数据集、约18.9万张图像以及人类、猕猴和小鼠的650万次神经活动记录，支持脑电（EEG）、脑磁（MEG）、功能磁共振（fMRI）、猕猴多单元活动、局部场电位、小鼠神经元放电与钙成像等七种信号；团队为不同模态分别设计分词器，再将Token输入共享Transformer，使图像与多种神经信号进入同一表征空间，形成视觉解码、视觉编码与跨脑信号转换三类能力。在与Meta FAIR通用大脑模型UBM直接对比的8项图像检索测试中，NeuroPlato全部胜出，平均准确率由63.2%提升至79.6%，相对提升约26%，并已公开论文、代码与模型权重。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>脑机接口与神经解码正成为基础模型竞争的新前沿，中国高校以统一开源框架在跨物种、跨模态上胜过Meta方案，具有明显的战略与产业价值。对我国有三层意义：一是把七种尺度悬殊的脑信号映射到共享表征空间，为脑疾病辅助诊断、假肢控制和神经工程提供了可复用的国产底座，有助于改变该领域长期依赖海外工具链的状况；二是「无需更新参数、仅用无标签脑电即可适配新用户」的特性，降低了临床采集与个体标定成本，利于向医疗与康复场景推广；三是此类神经数据与模型涉及高度敏感的生物隐私，应在开源推进同步建立数据授权、模型调用审计与伦理审查规范，把技术领先转化为可信赖的治理优势。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-6">
+      <h2 class="news-title">面壁智能开源MiniCPM-o 5.5，称其为全球首个原生全双工全模态智能体模型</h2>
+      <div class="news-meta">发布时间：2026-12-30（北京时间）　|　来源：IT之家 / 新浪财经　|　<a href="https://finance.sina.cn/tech/2026-12-30/detail-inkfxfaa9281522.d.html?vt=4" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日，面壁智能宣布MiniCPM-o 5.5正式开源，官方将其定义为全球首个原生全双工全模态智能体模型，采用混合专家（MoE）架构，总参数350亿、推理时激活约30亿，支持「边听边看边说、边思考边行动」。官方公布数据显示，该模型在实时交互评测Omni-StreamingEval中获75.1分，高于豆包Seed-Realtime-1.0的61.5分和Gemini 4 Live的48.5分；在全双工交互评测FDB v1.5中获88.3分，在工具调用评测OmniLiveAct中获37分（Gemini 4 Live为6.3分），在语音智能体评测τ-Voice中获87.7分（GPT-Live-1为81.7分）。该模型曾于12月23日TechDay发布，此次开放权重进一步覆盖端侧部署与二次开发需求。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>全双工、全模态与工具调用合一的端侧开源模型，正在把智能体交互从「一问一答」推向实时自然协作，与同日蚂蚁开源的LLaDA3.0-Live形成国产阵营的集中发力。对我国意义有三：一是35B-A3B的低激活架构便于在国产边缘算力与消费级硬件上本地运行，契合数据不出端、低时延响应的政企与智能硬件需求；二是开放权重让国内厂商可围绕实时打断、视觉伴随与动作执行做深度定制，加速机器人、车载座舱与陪伴终端的落地；三是上述成绩主要来自厂商自评与特定基准，仍需在真实噪声环境、长时多轮任务与第三方复现中检验，避免把榜单领先等同于产品可用。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-7">
+      <h2 class="news-title">蚂蚁百灵上线125B扩散语言模型LLaDA3.0-Air-Preview，自投机解码最高提速3.27倍</h2>
+      <div class="news-meta">发布时间：2026-12-30（北京时间）　|　来源：AIBase / GPTOnline　|　<a href="https://news.aibase.cn/flash/435555605258428836" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日，蚂蚁百灵（inclusionAI）在Hugging Face上线新一代扩散语言模型LLaDA3.0-Air-Preview，采用MIT许可，参数规模125B，基于Ling-3.2-Air（124B总参、5.5B激活的混合专家架构）继续训练，支持图文输入、中英双语与262144词元原生上下文。模型同时优化下一词元预测与掩码块重建，以「自投机解码（Self-Spec）」先用块扩散并行起草候选词元、再经一次自回归前向校验，无需额外挂载草稿模型；配套BiKDA、SOLDIFF与TVCE校正头。官方在19项基准中测得通用任务端到端提速3.27倍、智能体任务按模型步提速2.44倍、视觉语言任务2.58倍；AIME 2026得93.33分、GPQA Diamond 86.11分、Terminal-Bench 2.1得73.03分。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>把扩散并行起草与自回归验证折叠进同一套权重，直指智能体长链路推理的成本与时延瓶颈，对我国「国产算力+高效模型」协同具有现实价值。一是省去独立草稿模型，可直接降低推理服务部署与显存占用压力，利好国产推理集群承接高频智能体调用；二是MIT许可的百亿级多模态开放权重，为国内高校与企业提供了研究非自回归架构的稀缺样本，有助于在下一代解码范式上争取话语权；三是须客观看待官方提速数据对应单请求、特定SGLang配置，多并发生产环境收益尚待验证，且完整权重约233 GiB，对部署资源要求不低，不宜以纸面加速比替代真实单位任务成本测算。</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ 商业动态 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">商 业 动 态</div>
+    <article class="news-item" id="news-8">
+      <h2 class="news-title">博通向甲骨文提供最高157亿美元贷款，采购OpenAI定制芯片形成资金闭环</h2>
+      <div class="news-meta">发布时间：2026-12-30 16:43（北京时间）　|　来源：财联社 / 新浪财经　|　<a href="https://www.163.com/dy/article/LFDM8QSC05198CJN.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日财联社、新浪财经报道，甲骨文已与博通达成最高157亿美元（约合人民币1050亿元）的融资安排，用于采购博通与OpenAI联合开发的定制AI芯片「墨西哥辣椒（Jalapeño）」，这是OpenAI自研数据中心芯片首次安排此类融资。监管文件显示，该贷款为有担保的延迟提款定期贷款，固定年利率5.5%、期限5年，可在2026年10月30日至2029年3月29日分批提取，博通对相关AI机架享有第一顺位担保权；甲骨文可能直接拥有这些芯片再租回给OpenAI。整个交易形成「博通借钱给甲骨文—甲骨文采购博通为OpenAI打造的芯片—甲骨文再向OpenAI提供算力」的闭环，引发华尔街对AI产业链「循环融资」风险的重新审视。Jalapeño目标减少OpenAI对英伟达高价GPU的依赖，两家公司计划部署总功耗达10吉瓦的定制芯片及后续代际产品。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>供应商向客户放贷、客户再回头购买供应商芯片并返回算力给芯片需求方，是AI基础设施资本开支高企下「循环融资」的最新样本，对我国有两重警示。一是这一模式在需求上行期放大订单与估值，一旦终端收入不及预期，设备抵押贬值与交叉偿付风险将沿博通、甲骨文、OpenAI链条同步传导，我国推进「人工智能+」与算力网建设更应坚持以真实词元调用与行业付费为锚，警惕高杠杆和表外安排堆出虚高景气；二是OpenAI以定制ASIC压低推理成本、减少对英伟达约70%毛利率的依赖，验证了大厂「自研推理芯片+异构调度」的成本突围逻辑，国产云厂商宜尽早布局推理专用芯片与国产超节点协同，避免在算力定价权上长期被动。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-9">
+      <h2 class="news-title">金融时报：OpenAI营收增长停滞、单季支出135亿美元，万亿美元IPO前景承压</h2>
+      <div class="news-meta">发布时间：2026-12-30（北京时间）　|　来源：金融时报 / 腾讯新闻　|　<a href="https://news.qq.com/rain/a/20261230A06YE400" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日《金融时报》报道并经腾讯新闻等转述，OpenAI潜在投资者对其拟以超1万亿美元估值上市产生疑虑：公司自今夏年化营收触及约500亿美元后增长放缓，四季度表现低于内部预期，11月年化营收几乎持平；上个季度支出高达135亿美元，按年折算约540亿美元，仍处于亏损状态。报道指出，OpenAI在11月融资时估值为1.25万亿美元，低于此前设定的1.4万亿美元目标，且「年化收入」常以最近一个月销售额乘以12计算，容易高估真实增长。同日另有消息称OpenAI已向美国证券交易委员会（SEC）秘密递交IPO申请，目标估值1万亿美元，最快2027年上市；公司计划拓展企业订阅、广告、定制芯片与网络安全等增长领域以改善变现能力。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>在Anthropic已上市并保持高增速的对照下，OpenAI的收入兑现压力正在成为全球AI资本开支可持续性的风向标。对我国而言，一是海外头部模型公司「算力长约刚性、收入增长柔性」的矛盾若持续发酵，可能引发API涨价、算力配额收紧或融资环境趋紧，国内企业应提前评估跨境供应与融资波动的传导影响；二是这也为国产模型与算力争取了追赶窗口，但前提是坚持需求牵引，避免用循环订单和低利用率集群复制同样的财务风险；三是「年化收入」口径争议提示我国AI产业统计与信息披露应尽早建立统一、可核验的计量标准，以真实付费与单位任务成本衡量商业化质量，而非被估值叙事牵引。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-10">
+      <h2 class="news-title">蚂蚁灵波完成60亿元A轮融资，具身智能资本向「机器人大脑」集中</h2>
+      <div class="news-meta">发布时间：2026-12-30 09:59（北京时间）　|　来源：经济观察报 / 华夏时报　|　<a href="https://www.163.com/dy/article/LFCV4FU205199DKK.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日经济观察报、华夏时报报道，蚂蚁集团旗下具身智能公司蚂蚁灵波科技宣布完成60亿元A轮融资，中国电信人工智能基金、汇川产投、西子联合、蓝思科技、深创投、君联资本、北京机器人基金等20余家产业与财务投资机构参投，蚂蚁集团持续跟投，资金主要用于具身原生基础模型研发及商业化落地。公司成立于2024年12月，总部位于上海张江，定位打造「机器人大脑」，已推出多款LingBot系列模型及首款人形机器人Robbyant-R1。今年8月其原拟首轮募资15亿元，四个月后单轮落地60亿元，有消息称融资后估值超200亿元但未获证实。IT桔子数据显示，2026年上半年国内具身智能披露融资约935亿元，其中具身「大脑」方向约145亿元，资本重心正从人形本体转向基础模型与场景落地。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>「国资平台+产业资本+财务机构」联合出资、资金向具身基础模型倾斜，反映我国具身智能产业链正从整机演示进入大脑与真实场景兑现期。价值点有三：一是中国电信人工智能基金对应算力与运营商渠道、汇川产投对应伺服与工控、蓝思科技对应精密制造，产业资本带来的场景与供应链协同比单纯财务投资更能加速模型迭代；二是跨硬件通用「机器人大脑」路线契合我国本体品类繁杂的现实，有利于形成「一模型多本体」的国产软件底座；三是融资规模大幅超出原计划也提示估值前置风险，应以真实产线任务成功率、端到端部署成本与可持续订单检验商业化，而非以单轮融资额论胜负。</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ 政策风向 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">政 策 风 向</div>
+    <article class="news-item" id="news-11">
+      <h2 class="news-title">上海发布「模塑申城」实施方案：攻关10万亿参数级基模，2028年产业规模超8500亿元</h2>
+      <div class="news-meta">发布时间：2026-12-30 15:17（北京时间）　|　来源：解放日报 / 上海市政府　|　<a href="https://www.shanghai.gov.cn/nw4411/20261230/f3e7558b26884ab098a73356287efd63.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日，《上海市关于深入推进「模塑申城」加快智能经济发展的实施方案》正式发布，突出前沿技术攻坚、智能原生业态培育与真实场景验证，共部署16项重点任务。方案明确实施前沿模型「攀峰」计划，攻关10万亿（10T）参数级基座模型；强化智算基础设施全栈能力，支持「云边端」智算芯片技术攻关，开展近存计算、存算一体、光计算等前沿架构创新，并推动「芯模协同」。按目标，到2028年上海重点领域智能体应用普及率达85%，培育标志性智能原生产品和服务100个以上，推动2万台具身智能机器人实景应用，孵化AI创新企业3000家以上，带动人工智能产业规模超8500亿元。今年前9个月上海AI产业规模达5094.65亿元、同比增长17%，智能算力超21万PFlops，AI人才超30万人。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>在外部芯片管制立法化与国内AI法草案初审并行之际，上海以「10T参数基模+国产芯模协同+场景规模目标」给出地方落实路径，信号意义明确。对我国有三重启示：一是10万亿参数级目标与摩尔线程、曙光等厂商的十万卡集群规划形成需求—供给呼应，有助于把国产超节点、光互连与近存架构拉进前沿预训练的真实工程验证；二是2万台具身机器人实景应用和85%智能体普及率属高含金量场景指标，可为国产模型提供稀缺的真实反馈数据，但须防止以采购摊派完成指标；三是方案把算力券、模型券、语料券与产业规模绑定，应同步建立以集群利用率、单位Token成本和企业新增产值为核心的绩效评估，避免财政投入沉淀为低利用率产能。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-12">
+      <h2 class="news-title">美国五大AI巨头CEO同意2月9日首次同台出席众议院听证会，监管风向趋严</h2>
+      <div class="news-meta">发布时间：2026-12-30（北京时间）　|　来源：财联社 / 中新经纬　|　<a href="https://www.cls.cn/detail/2576300" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日财联社、中新经纬报道，美国众议院能源和商务委员会候任主席、民主党议员弗兰克·帕隆宣布，OpenAI CEO奥尔特曼、Anthropic CEO阿莫代伊、谷歌母公司Alphabet CEO皮查伊、Meta CEO扎克伯格与SpaceX CEO马斯克均已同意于2027年2月9日集体出席听证会，就AI安全风险、企业市场影响力及是否支持出台新监管法规接受质询。五家企业估值均超1万亿美元，前沿AI企业负责人集体列席尚属首次。同日，候任参议院卫生、教育、劳工和养老金委员会主席桑德斯致函上述五人及微软CEO纳德拉，邀请他们就AI对就业、隐私、公共卫生与退休保障的潜在风险作证。民主党重掌国会后，拟重点推动AI安全、算法透明度、深度伪造、未成年人保护，以及要求科技企业承担数据中心扩张带来的额外电力成本等立法。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>这场听证会标志美国AI治理从「行政宽松、企业自律」转向国会强监督，其议题设置与我国综合性立法形成耐人寻味的对照。对我国而言，一是美方若把前沿模型部署前审查、第三方安全评估与数据中心用电成本写入法律，将抬高全球前沿模型的合规与电力成本，国产模型在能效与单位Token成本上的优势可能进一步转化为国际竞争力；二是「任何AI系统必须可关闭」、算法透明度与未成年人保护等原则，与我国人工智能法草案的分级分类治理、全链条安全要求存在交集，我国宜加快配套标准与评测体系建设，把制度优势转为可互认的规则话语权；三是需警惕美方以安全审查为名对特定国家模型与云服务设置准入壁垒，提前做好出海合规预案。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-13">
+      <h2 class="news-title">教育部发布国家高等教育智慧教育平台2.0，推出AI学习助手「高小智」</h2>
+      <div class="news-meta">发布时间：2026-12-30（北京时间）　|　来源：教育部学校规划建设发展中心　|　<a href="https://csdp.edu.cn/article/11102.html" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日，教育部学校规划建设发展中心消息，教育部第四季度教育数字化活动暨人工智能赋能高等教育变革创新主题活动在京举行，正式发布国家高等教育智慧教育平台2.0。平台集成「十景·百模·千训·万课」资源，推出人工智能学习助手「高小智」，为高等教育人才培养模式改革提供数智支撑。教育部党组书记、部长怀进鹏出席并讲话，强调要建强用好国家智慧教育公共服务平台、深化产教融合与「双千计划」，加强人工智能赋能高校科学研究和工程技术创新，探索科学智能中心建设；同时开展负责任的人工智能应用、研发和政策规范建设，引导学生提出真问题、思考真问题，培养独立思考、独立判断和独立解决问题的能力，并立足高水平对外开放发挥中国AI教育的价值和影响力。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>国家级教育平台把AI助手与「百模」「千训」资源规模化接入高校，是我国「人工智能+教育」从试点走向公共基础设施的实质一步。对我国有三点价值：一是以统一公共平台承载教学、科研与就业服务，有助于避免各校重复建设低水平AI工具，并为国产大模型提供合规、高可信的规模化应用入口；二是明确提出培养独立思考与独立判断能力、开展负责任AI规范建设，回应了生成式AI环境下「学生依赖答案」的现实风险，与《中小学生人工智能素养框架（2026年版）》形成全学段衔接；三是把科学智能中心与产教融合写入部署，有利于把高校科研数据、国产算力与关键产业需求串成闭环。后续需关注平台调用中数据隐私、学术诚信评价与国产模型占比等配套规则落地。</p>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ 国防应用 ============ -->
+  <div class="cat-section">
+    <div class="cat-head">国 防 应 用</div>
+    <article class="news-item" id="news-14">
+      <h2 class="news-title">Neros「Bandit」自主反无人机拦截弹交付乌军、美特种作战司令部与海军陆战队</h2>
+      <div class="news-meta">发布时间：2026-12-30（北京时间）　|　来源：C4ISRNET / Defense News　|　<a href="https://www.c4isrnet.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日C4ISRNET报道，美国机器人防务公司Neros宣布，「Bandit」自主反无人机拦截弹已开始交付乌克兰部队、美国特种作战司令部（SOCOM）与海军陆战队。Bandit以追击撞击方式摧毁敌机，最高速度约300公里/小时（约186英里/小时）、交战距离15公里，可拦截Group 3及以下、重量至1300磅的无人系统，主要针对伊朗制「沙赫德」单向攻击无人机；公司称从零设计到交付用户不足9个月，最新P1型依据反馈增设热成像相机与摄像头气动调节机构，并缩小体积质量以改善航程与效率。Neros未披露交付数量及采购授权，其主力产品Archer单价约2000美元，Bandit沿用大量相同架构并保持相近低成本定位，可用于固定站点防御与单兵携行机动部署。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>「以约2000美元级低成本拦截弹对冲廉价单向攻击无人机」正在成为反无人机攻防经济账的主流解法，对我国有多重启示。一是美军与乌军同步快速列装、从概念到交付不足9个月，说明反无人装备的迭代周期已按软件与批量制造节奏压缩，我国完整的民用无人机、电机与飞控供应链具备成本与产能优势，应同步规划低成本可消耗拦截弹与快速补损体系；二是热成像与自主目标识别下放到单兵携行系统，意味着反无人能力正从平台级向班组级下沉，需配套发展车载、单兵与要地分层防御及电磁软杀伤手段；三是应关注其自主交战权限与友机识别机制，在提升反应速度的同时坚持人在回路的授权边界，防范误击与扩散风险。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-15">
+      <h2 class="news-title">乌军无人机部队司令警告AI武器失控风险，拒绝将战场数据上传AI系统</h2>
+      <div class="news-meta">发布时间：2026-12-30（北京时间）　|　来源：Tech Times　|　<a href="https://www.techtimes.com/articles/333150/20261230/ai-weapons-warning-ukraine-drone-chief-robert-brovdi-says-some-developers-admit-losing-control.htm" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日Tech Times报道，乌克兰武装部队无人系统部队司令罗伯特·布罗夫迪（呼号「马迪亚尔」）在基辅记者会上警告，部分AI武器开发商已承认「正在失去对它们的控制」，算法可能自行设定敌我识别与目标优先级，甚至在失灵情况下回转向发射方，且此类故障可能大规模出现。他透露，出于安全考虑，其部队至今未将多年战场数据上传至AI系统，原因是缺乏足够安全可控的处理环境，无法排除AI开发商窃取数据的风险，呼吁建立主权、安全的技术环境；但部队仍用自建IT工具以AI辅助分析任务，每次任务记录10项参数（含失败任务），据其估算AI辅助使数据价值提取率由传统方法约25%提升至约50%。与此同时，乌国防部已通过Brave1 Dataroom等平台向逾百家企业开放部分真实空情数据用于模型训练。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>来自实战一线指挥官的警告，为「AI自主打击加速落地」提供了少见的反向校准，对我国有三点价值：一是战场数据被视为与模型同等关键的战略资产，「主权安全处理环境」的诉求说明谁掌握数据闭环谁就掌握算法迭代主动权，我国应加强演训与真实场景数据的规范化积累、分级授权和可追溯管理，避免核心数据外流；二是「算法可能自行设定优先级」的风险指向自主交战权限与人在回路的硬约束，应在无人集群试验鉴定中设置明确的识别门槛、中止机制与责任归属，不能以牺牲可控性换取反应速度；三是乌方在开放部分数据加速软件迭代与保守核心数据之间做出的分层取舍，对我军民技军用与供应链协同同样具有方法参照意义。</p>
+      </div>
+    </article>
+    <article class="news-item" id="news-16">
+      <h2 class="news-title">英国国防部签约Valarian建设主权安全AI数据平台，供英乌及盟国协作开发国防AI</h2>
+      <div class="news-meta">发布时间：2026-12-30（北京时间）　|　来源：DefenceOn　|　<a href="https://defenceon.com/news/uk-ministry-defence-contracts-valarian-for-secure-ai-data-platform" target="_blank" rel="noopener">阅读原文 ↗</a></div>
+      <p class="news-brief">12月30日DefenceOn报道，英国国防部官方宣布，已与本土科技企业Valarian签订合同，由其开发用于安全存储与共享敏感军事信息的平台，使英国、乌克兰及其他盟国在各自保持数据独立控制的前提下共同开发国防人工智能。这是Valarian首次获得英国国防部合同。项目由2026年6月依《国防投资计划》1亿英镑拨款设立的「快速AI交付工作组」主导，英国AI大臣卡尼什卡·纳拉扬称该安排加快了面向科技企业的国防采购流程并促进本土产业增长；国防战备与工业大臣卢克·波拉德表示，项目把乌克兰战场经验与英国创新结合，为两军提供优势，同时确保最敏感数据仍受本国控制。英方称，该平台将带持续人工监督的安全分析环境，并作为未来盟国协作样板，以增强主权能力、减少对外部基础设施的依赖。</p>
+      <div class="news-value">
+        <span class="vlabel">▍价值点分析</span>
+        <p>「多国联合训练、各自数据主权不让渡」正成为盟国国防AI协作的制度模板，值得高度关注。对我国有三重启示：一是数据不出域、模型与算力协同的架构设计，实质是在联盟协作中保留主权控制权的工程手段，对跨国联合演训、维和与装备合作的数据治理具有直接参照价值；二是英国以1亿英镑专项和「快速AI交付工作组」压缩采购周期，把战场经验尽快转化为软件能力，提示我国应进一步畅通作战部队、科研单位与工业部门之间的需求反馈和快速列装通道；三是「主权AI基础设施」成为欧美防务采购的显性门槛，我国相关企业与科研机构在拓展国际合作时，需同步完善自主可控平台、数据分级与合规认证能力，避免在规则层被排除。</p>
+      </div>
+    </article>
+  </div>
+
+  <nav class="issue-nav">
+      <a class="nav-item nav-prev" href="2026-12-30.html"><svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><path d="M9.5 3L4.5 7.5L9.5 12M4.8 7.5H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>上一期 · 12月30日</span></a>
+      <a class="nav-item nav-index" href="../archive/2026.html">
+        <svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><path d="M2.5 3.5h10M2.5 7.5h10M2.5 11.5h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        <span>2026 年归档</span>
+      </a>
+      <span class="nav-item nav-disabled">下一期 · 尚未发布</span>
+      <a class="nav-item nav-rss" href="../feed.xml">
+        <svg viewBox="0 0 15 15" width="15" height="15" aria-hidden="true"><circle cx="3.2" cy="11.8" r="1.4" fill="currentColor"/><path d="M2.4 7.6a5 5 0 015 5M2.4 4a8.6 8.6 0 018.6 8.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg>
+        <span>RSS</span>
+      </a>
+    </nav>
+
+  <footer class="footer">
+    本速报由 AI 自动检索公开信源并生成，仅供研究参考。原始新闻版权归原媒体所有，点击标题下方链接可阅读原文。<br>
+    智武防务人工智能每日速报 · GLOBAL AI DAILY · 聚焦中国视角
+  </footer>
+
+</div>
+</body>
+</html>
